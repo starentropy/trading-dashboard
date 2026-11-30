@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<title>Crypto 信号仪表盘 · 机构交易模型</title>
+<style>
+:root[data-theme="dark"]{
+  --bg:#0b0f17; --bg2:#0e1420; --card:#131a28; --card2:#182234;
+  --border:#22304a; --border2:#2c3d5c;
+  --text:#e8edf7; --text2:#aab8cf; --muted:#6d7f9c;
+  --cyan:#22d3ee; --blue:#3b82f6; --green:#34d399; --red:#f87171;
+  --amber:#fbbf24; --purple:#a78bfa;
+  --grad:linear-gradient(135deg,#22d3ee,#3b82f6);
+  --shadow:0 8px 30px rgba(0,0,0,.35);
+}
+:root[data-theme="light"]{
+  --bg:#f4f6fb; --bg2:#eef1f8; --card:#ffffff; --card2:#f6f8fc;
+  --border:#dde4f0; --border2:#c9d4e8;
+  --text:#1a2333; --text2:#4a5875; --muted:#8391aa;
+  --cyan:#0891b2; --blue:#2563eb; --green:#059669; --red:#dc2626;
+  --amber:#d97706; --purple:#7c3aed;
+  --grad:linear-gradient(135deg,#0891b2,#2563eb);
+  --shadow:0 6px 24px rgba(30,50,90,.10);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg); color:var(--text); line-height:1.6;
+  -webkit-font-smoothing:antialiased; min-height:100vh;
+}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.tnum{font-variant-numeric:tabular-nums}
+
+/* ---------- top nav ---------- */
+header{
+  position:sticky;top:0;z-index:50;
+  background:color-mix(in srgb,var(--bg) 85%,transparent);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--border);
+}
+.nav{display:flex;align-items:center;gap:18px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;white-space:nowrap}
+.brand .dot{width:26px;height:26px;border-radius:8px;background:var(--grad);display:flex;align-items:center;justify-content:center;font-size:14px;color:#fff}
+.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+.tabs::-webkit-scrollbar{display:none}
+.tab{
+  padding:7px 14px;border-radius:9px;font-size:14px;color:var(--text2);
+  cursor:pointer;white-space:nowrap;border:1px solid transparent;user-select:none;
+  transition:all .18s;
+}
+.tab:hover{color:var(--text);background:var(--card2)}
+.tab.on{color:var(--cyan);background:color-mix(in srgb,var(--cyan) 12%,transparent);border-color:color-mix(in srgb,var(--cyan) 30%,transparent);font-weight:600}
+.iconbtn{
+  width:36px;height:36px;border-radius:9px;border:1px solid var(--border);
+  background:var(--card);color:var(--text2);cursor:pointer;font-size:16px;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .18s;
+}
+.iconbtn:hover{color:var(--text);border-color:var(--border2)}
+
+/* ---------- hero ---------- */
+.hero{padding:38px 0 22px}
+.hero h1{font-size:clamp(24px,4vw,34px);font-weight:800;letter-spacing:-.5px}
+.hero h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{color:var(--text2);margin-top:6px;font-size:14px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:3px 11px;border-radius:99px;font-size:12px;font-weight:600}
+.badge::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.badge.success{color:var(--green);background:color-mix(in srgb,var(--green) 13%,transparent)}
+.badge.failed{color:var(--red);background:color-mix(in srgb,var(--red) 13%,transparent)}
+.badge.skipped{color:var(--amber);background:color-mix(in srgb,var(--amber) 13%,transparent)}
+.badge.partial{color:var(--amber);background:color-mix(in srgb,var(--amber) 13%,transparent)}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0}
+.stat{
+  background:var(--card);border:1px solid var(--border);border-radius:14px;
+  padding:16px 18px;box-shadow:var(--shadow);position:relative;overflow:hidden;
+}
+.stat::after{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:var(--grad);opacity:.7}
+.stat .k{font-size:12px;color:var(--muted);font-weight:500}
+.stat .v{font-size:26px;font-weight:800;margin-top:3px;letter-spacing:-.5px}
+.stat .s{font-size:11px;color:var(--text2);margin-top:2px}
+
+/* ---------- sections ---------- */
+section{padding:26px 0 8px;display:none}
+section.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.sec-head h2{font-size:21px;font-weight:800;letter-spacing:-.3px}
+.sec-head .hint{font-size:13px;color:var(--muted)}
+.divider{height:1px;background:var(--border);margin:28px 0 0}
+
+.grid{display:grid;gap:14px}
+.grid.crypto{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+
+/* ---------- asset card ---------- */
+.asset{
+  background:var(--card);border:1px solid var(--border);border-radius:16px;
+  padding:20px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:14px;
+}
+.asset .head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.asset .sym{font-size:22px;font-weight:800;letter-spacing:-.3px;display:flex;align-items:center;gap:8px}
+.asset .sym .logo{width:30px;height:30px;border-radius:9px;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800}
+.asset .price{text-align:right}
+.asset .price .p{font-size:20px;font-weight:700}
+.asset .price .src{font-size:11px;color:var(--muted)}
+.scores{display:grid;gap:7px}
+.score-row{display:grid;grid-template-columns:56px 1fr 38px;gap:10px;align-items:center;font-size:12px;color:var(--text2)}
+.bar{height:6px;border-radius:99px;background:var(--card2);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:99px;transition:width .6s ease}
+.score-row .num{text-align:right;font-weight:600;color:var(--text)}
+.plan{
+  border:1px solid color-mix(in srgb,var(--green) 35%,transparent);
+  background:color-mix(in srgb,var(--green) 7%,var(--card));
+  border-radius:12px;padding:13px 15px;
+}
+.plan .pt{font-size:12px;font-weight:700;color:var(--green);display:flex;justify-content:space-between;margin-bottom:9px}
+.plan .pt .rr{color:var(--amber)}
+.plan-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:8px 12px}
+.plan-grid .cell .k{font-size:10px;color:var(--muted)}
+.plan-grid .cell .v{font-size:13px;font-weight:700}
+.plan-grid .cell .v.long{color:var(--green)}
+.plan-grid .cell .v.short{color:var(--red)}
+.plan-grid .cell .v.warn{color:var(--amber)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{
+  display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:8px;
+  font-size:11.5px;font-weight:600;border:1px solid transparent;
+}
+.chip.ok{color:var(--green);background:color-mix(in srgb,var(--green) 11%,transparent);border-color:color-mix(in srgb,var(--green) 26%,transparent)}
+.chip.half{color:var(--amber);background:color-mix(in srgb,var(--amber) 11%,transparent);border-color:color-mix(in srgb,var(--amber) 26%,transparent)}
+.chip.gray{color:var(--text2);background:var(--card2);border-color:var(--border)}
+.chip .arrow{font-weight:800}
+.meta-row{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:11.5px;color:var(--muted)}
+.meta-row b{color:var(--text2);font-weight:600}
+.warns{font-size:11.5px;color:var(--amber);display:grid;gap:4px}
+.empty{
+  border:1px dashed var(--border2);border-radius:14px;padding:28px;
+  text-align:center;color:var(--text2);font-size:14px;background:var(--bg2);
+}
+.empty b{color:var(--text)}
+
+/* ---------- runs ---------- */
+.runs{display:grid;gap:8px}
+.run{
+  display:grid;grid-template-columns:92px 70px 1fr;gap:12px;align-items:center;
+  background:var(--card);border:1px solid var(--border);border-radius:12px;padding:11px 15px;font-size:13px;
+}
+.run .d{font-weight:700}
+.run .dt{color:var(--muted);font-size:12px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center}
+
+/* ---------- footer ---------- */
+footer{padding:34px 0 44px;color:var(--muted);font-size:12px;text-align:center}
+footer .disc{max-width:640px;margin:0 auto 8px;line-height:1.7}
+
+/* ---------- loading / error ---------- */
+#loading{padding:90px 20px;text-align:center;color:var(--text2)}
+.spin{width:34px;height:34px;margin:0 auto 14px;border-radius:50%;border:3px solid var(--border2);border-top-color:var(--cyan);animation:sp 0.8s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+#error{display:none;padding:60px 20px;text-align:center}
+#error h3{color:var(--red);margin-bottom:8px}
+
+@media (max-width:640px){
+  .wrap{padding:0 14px}
+  .nav{height:54px;gap:10px}
+  .brand span.txt{display:none}
+  .hero{padding:26px 0 14px}
+  .stat .v{font-size:21px}
+  .grid.crypto{grid-template-columns:1fr}
+  .run{grid-template-columns:84px 56px 1fr;padding:10px 12px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand"><div class="dot">₿</div><span class="txt">Crypto 信号</span></div>
+    <nav class="tabs" id="tabs">
+      <div class="tab on" data-sec="signals">信号</div>
+      <div class="tab" data-sec="runs">运行记录</div>
+    </nav>
+    <button class="iconbtn" id="themeBtn" title="切换主题">◐</button>
+  </div>
+</header>
+
+<div class="wrap">
+  <div id="loading"><div class="spin"></div>正在加载数据…</div>
+  <div id="error"><h3>数据加载失败</h3><p id="errmsg"></p><p style="margin-top:10px">请确认 data.json 与本页面在同一目录，或刷新重试。</p></div>
+  <div id="app" style="display:none">
+    <div class="hero">
+      <h1>Crypto <span class="grad">信号仪表盘</span></h1>
+      <div class="sub" id="heroSub"></div>
+    </div>
+    <div class="stats" id="stats"></div>
+
+    <section class="on" id="sec-signals">
+      <div class="sec-head"><h2>机构交易模型扫描</h2><span class="hint" id="cryptoHint"></span></div>
+      <div class="grid crypto" id="cryptoGrid"></div>
+      <div class="divider"></div>
+    </section>
+    <section id="sec-runs">
+      <div class="sec-head"><h2>运行记录</h2><span class="hint">每日扫描任务的执行情况</span></div>
+      <div id="runsBox"></div>
+      <div class="divider"></div>
+    </section>
+  </div>
+</div>
+
+<footer>
+  <div class="disc">本页为研究模型输出，确认信号只使用已收盘 K 线；不构成投资建议。</div>
+  <div>Crypto Institutional Agent — 每日自动更新</div>
+</footer>
+
+<script>
+"use strict";
+const $ = (s, p=document) => p.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmtTime = iso => { if(!iso) return "—"; const d = new Date(iso); return isNaN(d) ? iso : d.toLocaleString("zh-CN",{month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"}); };
+const ago = tsSec => { if(!tsSec) return ""; const s = Math.floor(Date.now()/1000 - tsSec); if(s<0||s>86400*3) return ""; const m=Math.floor(s/60); if(m<1) return "刚刚"; if(m<60) return m+" 分钟前"; const h=Math.floor(m/60); if(h<24) return h+" 小时前"; return Math.floor(h/24)+" 天前"; };
+const fmtPrice = p => { if(p==null) return "—"; if(p>=1000) return p.toLocaleString("zh-CN",{maximumFractionDigits:1}); if(p>=1) return p.toFixed(3); if(p>=0.01) return p.toFixed(4); return p.toPrecision(4); };
+const fmtCap = v => { if(v==null) return "—"; const u=[[1e12,"T"],[1e9,"B"],[1e6,"M"],[1e3,"K"]]; for(const [n,s] of u) if(v>=n) return "$"+(v/n).toFixed(v/n>=100?0:1)+s; return "$"+Math.round(v); };
+
+const MODEL_NAMES = {price_k:"价K", breakout:"突破", strong_gets_stronger:"强者恒强", multi_timeframe_confluence:"多周期共振", one_plus_three:"一加三", dark_horse:"黑马", reference_standard_revision:"参照系修正"};
+const PROVIDER_NAMES = {okx:"OKX", bybit:"Bybit", binance:"Binance", coingecko:"CoinGecko", defillama:"DefiLlama", coinglass:"CoinGlass", wind_mcp:"Wind 宏观"};
+const STATUS_META = {success:["成功","success"], failed:["失败","failed"], skipped:["跳过","skipped"], partial:["部分","partial"]};
+
+function signalChip(s){
+  const name = MODEL_NAMES[s.model] || s.model;
+  const ok = ["confirmed","confirmed_13","flying"].includes(s.status);
+  const half = s.status === "price_k";
+  const cls = ok ? "ok" : half ? "half" : "gray";
+  const icon = ok ? "✓" : half ? "◐" : "—";
+  const arrow = s.direction === "up" ? '<span class="arrow" style="color:var(--green)">↑</span>' : s.direction === "down" ? '<span class="arrow" style="color:var(--red)">↓</span>' : "";
+  return `<span class="chip ${cls}">${icon} ${esc(name)}·${esc(s.timeframe)}·${arrow}${esc(s.score)}</span>`;
+}
+
+function assetCard(a){
+  const bars = [
+    ["综合", a.total_score, "var(--grad)"],
+    ["技术", a.technical_score, "var(--cyan)"],
+    ["基本面", a.fundamental_score, "var(--purple)"],
+    ["风险", a.risk_score, "var(--amber)"],
+  ].map(([k,v,c]) => `<div class="score-row"><span>${k}</span><div class="bar"><i style="width:${Math.max(2,Math.min(100,v))}%;background:${c}"></i></div><span class="num tnum">${v}</span></div>`).join("");
+
+  const plan = a.trade_plan ? `
+    <div class="plan">
+      <div class="pt"><span>${a.trade_plan.side === "short" ? "做空计划" : "做多计划"}</span><span class="rr tnum">盈亏比 ${a.trade_plan.reward_risk_ratio}:1</span></div>
+      <div class="plan-grid">
+        <div class="cell"><div class="k">买入区间</div><div class="v long tnum">${fmtPrice(a.trade_plan.entry_low)} – ${fmtPrice(a.trade_plan.entry_high)}</div></div>
+        <div class="cell"><div class="k">止盈</div><div class="v long tnum">${fmtPrice(a.trade_plan.take_profit)}</div></div>
+        <div class="cell"><div class="k">止损</div><div class="v short tnum">${fmtPrice(a.trade_plan.stop_loss)}</div></div>
+        <div class="cell"><div class="k">预期收益</div><div class="v tnum">+${a.trade_plan.expected_return_pct}%</div></div>
+        <div class="cell"><div class="k">风险</div><div class="v warn tnum">${a.trade_plan.risk_pct}%</div></div>
+      </div>
+    </div>` : "";
+
+  const warns = (a.data_warnings||[]).length ? `<div class="warns">${a.data_warnings.map(w => "⚠ " + esc(w)).join("")}</div>` : "";
+  const signals = a.signals.length ? `<div class="chips">${a.signals.map(signalChip).join("")}</div>` : `<div class="chips"><span class="chip gray">— 无严格信号</span></div>`;
+  const priceAgo = ago(a.price_time);
+
+  return `<div class="asset">
+    <div class="head">
+      <div class="sym"><div class="logo">${esc(a.symbol.slice(0,2))}</div>${esc(a.symbol)}</div>
+      <div class="price"><div class="p tnum">$${fmtPrice(a.price)}</div><div class="src">${esc(PROVIDER_NAMES[a.price_source]||a.price_source||"—")}${priceAgo?" · "+priceAgo:""}</div></div>
+    </div>
+    <div class="scores">${bars}</div>
+    ${plan}
+    ${signals}
+    <div class="meta-row">
+      <span>市值 <b class="tnum">${fmtCap(a.market_cap_usd)}</b></span>
+      ${a.ath_distance_pct!=null ? `<span>距 ATH <b class="tnum">${a.ath_distance_pct.toFixed(1)}%</b></span>` : ""}
+    </div>
+    ${warns}
+  </div>`;
+}
+
+function runRow(r){
+  const [label, cls] = STATUS_META[r.status] || [r.status||"—", "skipped"];
+  return `<div class="run">
+    <span class="d tnum">${esc(r.date)}</span>
+    <span><span class="badge ${cls}">${label}</span></span>
+    <span class="dt"><span>${r.count ? `<b class="tnum" style="color:var(--text)">${r.count}</b> 条确认信号 · ` : ""}${esc(r.detail||"—")}</span><span style="margin-left:auto">${esc(r.source||"")}</span></span>
+  </div>`;
+}
+
+function render(D){
+  const S = D.stats || {};
+  $("#heroSub").innerHTML = [
+    `<span>数据更新于 ${fmtTime(D.generated_at)}</span>`,
+    D.latest_run && D.latest_run.date !== "-" ? `<span class="badge ${(STATUS_META[D.latest_run.status]||["","skipped"])[1]}">${(STATUS_META[D.latest_run.status]||[D.latest_run.status])[0]} · ${esc(D.latest_run.date)}</span>` : "",
+    `<span>${esc((D.crypto&&D.crypto.symbols||[]).join(" / "))}</span>`,
+  ].filter(Boolean).join("");
+
+  $("#stats").innerHTML = [
+    stat("扫描标的", S.symbols_total ?? 0, "今日扫描"),
+    stat("严格确认", S.confirmed_total ?? 0, "条确认信号"),
+    stat("交易计划", S.plans_total ?? 0, "个优先标的"),
+    (()=>{ const th=(D.crypto||{}).thermometer;
+      return stat("市场温度计", th ? (th.verdict||"—") : "—",
+        th ? (th.verdict_detail||"黑马出世标的群测市") : "黑马出世标的群测市", true); })(),
+    stat("最近运行", (D.latest_run||{}).date!=null ? (D.latest_run.date||"—") : "—", (D.latest_run||{}).detail||"", true),
+  ].join("");
+
+  // signals tab
+  $("#cryptoHint").textContent = D.crypto ? `确认信号只用已收盘 K 线 · 更新于 ${fmtTime(D.crypto.generated_at)}` : "";
+  $("#cryptoGrid").innerHTML = D.crypto
+    ? (D.crypto.assets.length ? D.crypto.assets.map(assetCard).join("") : `<div class="empty">无标的数据</div>`)
+    : `<div class="empty"><b>今天还没有扫描数据</b><br>每日任务运行后此处自动更新</div>`;
+
+  // runs tab
+  $("#runsBox").innerHTML = `
+    <div class="sec-head"><h2>执行历史</h2><span class="hint">最近 ${(D.runs||[]).length} 条</span></div>
+    <div class="runs">${(D.runs||[]).length ? D.runs.map(runRow).join("") : `<div class="empty">暂无运行记录</div>`}</div>`;
+}
+
+function stat(k, v, s, accent){
+  return `<div class="stat"><div class="k">${esc(k)}</div><div class="v">${esc(v)}</div><div class="s">${esc(s)}</div></div>`;
+}
+
+/* tabs */
+$("#tabs").addEventListener("click", e => {
+  const t = e.target.closest(".tab"); if(!t) return;
+  document.querySelectorAll(".tab").forEach(x => x.classList.toggle("on", x===t));
+  document.querySelectorAll("section").forEach(s => s.classList.toggle("on", s.id === "sec-"+t.dataset.sec));
+  window.scrollTo({top:0, behavior:"smooth"});
+});
+
+/* theme */
+const themeBtn = $("#themeBtn");
+function applyTheme(t){ document.documentElement.dataset.theme = t; themeBtn.textContent = t==="dark" ? "☀" : "☾"; }
+let saved = "dark";
+try { saved = localStorage.getItem("dash-theme") || "dark"; } catch(e){}
+applyTheme(saved);
+themeBtn.addEventListener("click", () => {
+  const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  applyTheme(next);
+  try { localStorage.setItem("dash-theme", next); } catch(e){}
+});
+
+/* load */
+fetch("data.json", {cache:"no-store"})
+  .then(r => { if(!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+  .then(D => {
+    $("#loading").style.display = "none";
+    $("#app").style.display = "block";
+    render(D);
+  })
+  .catch(err => {
+    $("#loading").style.display = "none";
+    $("#errmsg").textContent = String(err);
+    $("#error").style.display = "block";
+  });
+</script>
+</body>
+</html>
