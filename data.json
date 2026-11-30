@@ -1,113 +1,108 @@
 {
- "generated_at": "2026-11-30T07:21:11+00:00",
+ "generated_at": "2026-11-30T07:45:31+00:00",
  "stats": {
-  "symbols_total": 106,
-  "plans_total": 8,
-  "confirmed_total": 12
+  "symbols_total": 101,
+  "plans_total": 10,
+  "confirmed_total": 18
  },
  "crypto": {
-  "generated_at": "2026-11-30T07:21:11.753442+00:00",
+  "generated_at": "2026-11-30T07:45:26.340812+00:00",
   "symbols": [
+   "O",
+   "PIEVERSE",
+   "EVAA",
    "DODO",
    "ADA",
    "NIGHT",
    "LTC",
    "LIT",
    "PONS",
-   "BICO",
    "YB",
-   "OPG",
-   "牛来",
-   "AVA",
-   "LISTA",
    "JST",
    "PORTAL",
-   "HEI",
+   "ELSA",
+   "AVA",
    "CAKE",
+   "LISTA",
+   "HEI",
    "HAEDAL",
    "U",
    "MARSCOIN",
    "QNT",
    "ANTB",
-   "币安人生",
-   "JUV",
-   "ERA",
-   "FF",
-   "EVAA",
-   "ELSA",
-   "PIEVERSE",
-   "EUL",
-   "NVDAON",
-   "GAIB",
-   "KNTQ",
-   "ADI",
    "AAPLX",
-   "BDX",
    "ANTX",
-   "AMZNON",
-   "TSLAON",
-   "METAON",
-   "QQQON",
-   "SPYON",
    "INFI",
-   "GOOGLON",
-   "AAPLON",
    "TEA",
    "KCS",
-   "XMR",
    "FIGHT",
-   "RITUAL",
-   "IDOL",
-   "O",
+   "XMR",
+   "币安人生",
+   "JUV",
    "AKE",
-   "VERITY",
+   "ERA",
+   "STAY",
    "GNOT",
-   "KONET",
    "SWARM",
+   "FF",
    "CASHCAT",
    "USELESS",
-   "ICNT",
    "LAPTOP",
    "RAIN",
+   "1000CAT",
+   "OPG",
+   "牛来",
+   "KONET",
    "MHA",
+   "SWARMS",
+   "EUL",
+   "INIT",
+   "GAIB",
+   "VERITY",
    "THE",
    "DOGE",
    "NEAR",
    "SUI",
    "LINK",
-   "RWUSD",
-   "INIT",
-   "SKDDB",
-   "BCH",
-   "SOL",
-   "HYPE",
+   "KNTQ",
    "OP",
-   "ONDO",
    "TAO",
+   "ONDO",
    "ARB",
-   "ETH",
+   "SOL",
+   "AVAX",
+   "RWUSD",
+   "ADI",
+   "BDX",
+   "RITUAL",
+   "IDOL",
+   "SKDDB",
+   "WLD",
+   "ROBO",
+   "HYPE",
    "XRP",
    "PEPE",
+   "WLFI",
    "TRUMP",
    "TRX",
    "UNI",
-   "BTC",
    "BNB",
    "FIL",
    "PUMP",
+   "BTC",
    "DOT",
    "SHIB",
-   "FOGO",
+   "XLM",
+   "ENA",
+   "KITE",
+   "BLUR",
    "SPACE",
-   "WLD",
-   "ROBO",
+   "BCH",
    "CFG",
    "SSV",
    "NES",
-   "WLFI",
    "ZEC",
-   "KITE",
-   "BLUR",
+   "ETH",
    "OKB",
    "GRVT",
    "MON",
@@ -124,19 +119,29 @@
    "coingecko_identity": "ok（16658 个加密资产符号）",
    "coingecko": "ok",
    "defillama": "ok",
-   "delivery_quality_gate": "blocked：日线成功 67/106，身份核验=True"
+   "delivery_quality_gate": "ok"
   },
   "thermometer": {
    "kind": "dark_horse_trough",
    "source": "《机构交易模型》模型三·市场温度计（黑马出世标的群测市）",
-   "sample_size": 3,
+   "sample_size": 5,
    "max_symbols": 10,
    "above_count": 0,
-   "broken_count": 3,
+   "broken_count": 5,
    "unknown_count": 0,
-   "verdict": "中性",
-   "verdict_detail": "0 个守住、3 个跌破/放弃（不足 5 个），原文只定义强势/弱势两端 → 介于两者之间",
+   "verdict": "弱势",
+   "verdict_detail": "5/5 个跌破槽半分位或主力放弃（≥5 个）→ 弱势市场",
    "items": [
+    {
+     "symbol": "EVAA",
+     "status": "invalid",
+     "state": "broken",
+     "state_zh": "跌破/放弃",
+     "slot": "—",
+     "trough_half": null,
+     "price": 11.5774,
+     "score": 40
+    },
     {
      "symbol": "U",
      "status": "invalid",
@@ -148,13 +153,23 @@
      "score": 40
     },
     {
+     "symbol": "IDOL",
+     "status": "invalid",
+     "state": "broken",
+     "state_zh": "跌破/放弃",
+     "slot": "—",
+     "trough_half": null,
+     "price": 0.02372,
+     "score": 40
+    },
+    {
      "symbol": "BLUR",
      "status": "invalid",
      "state": "broken",
      "state_zh": "跌破/放弃",
      "slot": "—",
      "trough_half": null,
-     "price": 0.00403,
+     "price": 0.00406,
      "score": 40
     },
     {
@@ -164,26 +179,193 @@
      "state_zh": "跌破/放弃",
      "slot": "—",
      "trough_half": null,
-     "price": 0.0908,
+     "price": 0.0899,
      "score": 40
     }
    ],
    "notes": [
-    "样本 3/10：出世标的不足十个，结论仅基于现有样本（不硬凑）"
+    "样本 5/10：出世标的不足十个，结论仅基于现有样本（不硬凑）"
    ]
   },
   "assets": [
    {
-    "symbol": "DODO",
-    "price": 0.04025,
-    "price_source": "binance",
-    "price_time": 1796023232.024,
-    "total_score": 62.1,
-    "technical_score": 91.0,
+    "symbol": "O",
+    "price": 0.5187,
+    "price_source": "kucoin",
+    "price_time": 1796024607.07,
+    "total_score": 67.0,
+    "technical_score": 100.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": 40198927,
-    "ath_distance_pct": -99.52011,
+    "market_cap_usd": 83075984,
+    "ath_distance_pct": -57.76828,
+    "signals": [
+     {
+      "model": "price_k",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "confirmed_13",
+      "score": 92,
+      "caveats": [
+       "15%规则：价K→确认涨幅已达 19.4%，原文规定不追，等回落"
+      ]
+     },
+     {
+      "model": "breakout",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "confirmed",
+      "score": 85,
+      "caveats": []
+     },
+     {
+      "model": "reference_standard",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "strong",
+      "score": 85,
+      "caveats": [
+       "参未跌破：强势上涨中，参标修买点未出现"
+      ]
+     },
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     }
+    ],
+    "trade_plan": {
+     "side": "long",
+     "entry_low": 0.5323844999999999,
+     "entry_high": 0.57696,
+     "take_profit": 1.23342,
+     "stop_loss": 0.417012,
+     "expected_return_pct": 113.78,
+     "risk_pct": 27.72,
+     "reward_risk_ratio": 4.1
+    },
+    "data_warnings": []
+   },
+   {
+    "symbol": "PIEVERSE",
+    "price": 4.1853,
+    "price_source": "kucoin",
+    "price_time": 1796024530.568,
+    "total_score": 61.6,
+    "technical_score": 95.0,
+    "fundamental_score": 0.0,
+    "risk_score": 38.0,
+    "market_cap_usd": 1126095217,
+    "ath_distance_pct": -23.05048,
+    "signals": [
+     {
+      "model": "price_k",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "confirmed_13",
+      "score": 92,
+      "caveats": [
+       "15%规则：价K→确认涨幅已达 165.0%，原文规定不追，等回落"
+      ]
+     },
+     {
+      "model": "breakout",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "confirmed",
+      "score": 85,
+      "caveats": [
+       "阴线突破：收盘价突破前高但K线收阴，进攻性弱（原文未限定突破K阴阳，仅作提示）"
+      ]
+     }
+    ],
+    "trade_plan": {
+     "side": "long",
+     "entry_low": 1.956975,
+     "entry_high": 2.2401,
+     "take_profit": 5.3455,
+     "stop_loss": 1.35375,
+     "expected_return_pct": 138.63,
+     "risk_pct": 39.57,
+     "reward_risk_ratio": 3.5
+    },
+    "data_warnings": [
+     "kucoin/coingecko 价格偏差 2.04%（kucoin 4.1853 / coingecko 4.1），该价格未通过交叉验证"
+    ]
+   },
+   {
+    "symbol": "EVAA",
+    "price": 11.5774,
+    "price_source": "kucoin",
+    "price_time": 1796024366.712,
+    "total_score": 59.9,
+    "technical_score": 92.0,
+    "fundamental_score": 0.0,
+    "risk_score": 38.0,
+    "market_cap_usd": 76233285,
+    "ath_distance_pct": -15.23251,
+    "signals": [
+     {
+      "model": "price_k",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "confirmed_13",
+      "score": 92,
+      "caveats": [
+       "15%规则：价K→确认涨幅已达 97.8%，原文规定不追，等回落"
+      ]
+     },
+     {
+      "model": "breakout",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "failed",
+      "score": 40,
+      "caveats": [
+       "假突破：收盘价跌回突破K线最低点下方，趋势延续失败"
+      ]
+     },
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "invalid",
+      "score": 40,
+      "caveats": [
+       "黑马陨落/主力放弃：出世最低点被收盘价跌破，原文规定无条件离场，不再跟踪"
+      ]
+     }
+    ],
+    "trade_plan": {
+     "side": "long",
+     "entry_low": 2.691362,
+     "entry_high": 2.8618,
+     "take_profit": 8.7307,
+     "stop_loss": 1.284115,
+     "expected_return_pct": 205.08,
+     "risk_pct": 55.13,
+     "reward_risk_ratio": 3.7
+    },
+    "data_warnings": [
+     "kucoin/coingecko 价格偏差 2.18%（kucoin 11.5774 / coingecko 11.83），该价格未通过交叉验证"
+    ]
+   },
+   {
+    "symbol": "DODO",
+    "price": 0.04052,
+    "price_source": "binance",
+    "price_time": 1796024590.186,
+    "total_score": 59.4,
+    "technical_score": 91.0,
+    "fundamental_score": 0.0,
+    "risk_score": 38.0,
+    "market_cap_usd": 40412132,
+    "ath_distance_pct": -99.5176,
     "signals": [
      {
       "model": "breakout",
@@ -214,19 +396,21 @@
      "risk_pct": 24.14,
      "reward_risk_ratio": 1.7
     },
-    "data_warnings": []
+    "data_warnings": [
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for DODO"
+    ]
    },
    {
     "symbol": "ADA",
-    "price": 0.1448,
+    "price": 0.1443,
     "price_source": "binance",
-    "price_time": 1796023229.217,
+    "price_time": 1796024592.296,
     "total_score": 58.9,
     "technical_score": 100.0,
     "fundamental_score": 0.0,
     "risk_score": 74.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 5413451434,
+    "ath_distance_pct": -95.33411,
     "signals": [
      {
       "model": "multi_timeframe_confluence",
@@ -260,22 +444,22 @@
      "reward_risk_ratio": 2.4
     },
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ADAUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ADAUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ADAUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
     "symbol": "NIGHT",
-    "price": 0.05301,
+    "price": 0.05288,
     "price_source": "binance",
-    "price_time": 1796023217.319,
-    "total_score": 57.8,
+    "price_time": 1796024583.495,
+    "total_score": 55.1,
     "technical_score": 98.0,
     "fundamental_score": 0.0,
-    "risk_score": 74.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "risk_score": 92.0,
+    "market_cap_usd": 874610894,
+    "ath_distance_pct": -55.56875,
     "signals": [
      {
       "model": "price_k",
@@ -319,22 +503,23 @@
      "reward_risk_ratio": 1.1
     },
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=NIGHTUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=NIGHTUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=NIGHTUSDT&interval=M&limit=80&end=None -> HTTP 403",
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for NIGHT"
     ]
    },
    {
     "symbol": "LTC",
-    "price": 43.6,
+    "price": 43.57,
     "price_source": "binance",
-    "price_time": 1796023229.14,
+    "price_time": 1796024591.175,
     "total_score": 50.1,
     "technical_score": 84.0,
     "fundamental_score": 0.0,
     "risk_score": 74.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 3388709863,
+    "ath_distance_pct": -89.39479,
     "signals": [
      {
       "model": "one_plus_three",
@@ -366,22 +551,22 @@
      "reward_risk_ratio": 5.0
     },
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=LTCUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=LTCUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=LTCUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
     "symbol": "LIT",
-    "price": 2.875,
+    "price": 2.827,
     "price_source": "kucoin",
-    "price_time": 1796023209.875,
+    "price_time": 1796024558.404,
     "total_score": 46.2,
     "technical_score": 84.0,
     "fundamental_score": 0.0,
     "risk_score": 100.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 712568235,
+    "ath_distance_pct": -63.73607,
     "signals": [
      {
       "model": "one_plus_three",
@@ -413,24 +598,25 @@
      "reward_risk_ratio": 4.5
     },
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "kraken/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "kraken/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=LITUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "kraken/1D K线拉取失败: HttpError: Kraken error: EQuery:Unknown asset pair",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=LITUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "kraken/1W K线拉取失败: HttpError: Kraken error: EQuery:Unknown asset pair",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=LITUSDT&interval=M&limit=80&end=None -> HTTP 403",
+     "kucoin/coingecko 价格偏差 1.17%（kucoin 2.827 / coingecko 2.86），该价格未通过交叉验证"
     ]
    },
    {
     "symbol": "PONS",
-    "price": 0.1217,
+    "price": 0.1212,
     "price_source": "kucoin",
-    "price_time": 1796023221.184,
+    "price_time": 1796024580.185,
     "total_score": 46.2,
     "technical_score": 84.0,
     "fundamental_score": 0.0,
     "risk_score": 100.0,
-    "market_cap_usd": 81010738,
-    "ath_distance_pct": -87.53376,
+    "market_cap_usd": 80705204,
+    "ath_distance_pct": -87.54944,
     "signals": [
      {
       "model": "one_plus_three",
@@ -462,57 +648,18 @@
      "reward_risk_ratio": 22.6
     },
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "kraken/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "kraken/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError",
-     "交叉核价源 coingecko 不可用: HttpError"
-    ]
-   },
-   {
-    "symbol": "BICO",
-    "price": 0.0113,
-    "price_source": "binance",
-    "price_time": 1796023245.309,
-    "total_score": 44.1,
-    "technical_score": 78.0,
-    "fundamental_score": 0.0,
-    "risk_score": 92.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [
-     {
-      "model": "one_plus_three",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "confirmed",
-      "score": 78,
-      "caveats": []
-     }
-    ],
-    "trade_plan": {
-     "side": "long",
-     "entry_low": 0.01003,
-     "entry_high": 0.010855,
-     "take_profit": 0.09,
-     "stop_loss": 0.0093195,
-     "expected_return_pct": 729.11,
-     "risk_pct": 14.15,
-     "reward_risk_ratio": 51.5
-    },
-    "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError",
-     "交叉核价源 coingecko 不可用: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=PONSUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "kraken/1D K线拉取失败: HttpError: Kraken error: EQuery:Unknown asset pair",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=PONSUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "kraken/1W K线拉取失败: HttpError: Kraken error: EQuery:Unknown asset pair",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=PONSUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
     "symbol": "YB",
-    "price": 0.0736,
+    "price": 0.0731,
     "price_source": "binance",
-    "price_time": 1796023250.334,
+    "price_time": 1796024616.256,
     "total_score": 44.1,
     "technical_score": 78.0,
     "fundamental_score": 0.0,
@@ -540,23 +687,689 @@
      "reward_risk_ratio": 6.8
     },
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError",
-     "交叉核价源 coingecko 不可用: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=YBUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=YBUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=YBUSDT&interval=M&limit=80&end=None -> HTTP 403",
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for YB"
     ]
    },
    {
-    "symbol": "OPG",
-    "price": 0.1583,
+    "symbol": "JST",
+    "price": 0.15704,
     "price_source": "binance",
-    "price_time": 1796023237.535,
+    "price_time": 1796024580.747,
+    "total_score": 15.9,
+    "technical_score": 7.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 1256109304,
+    "ath_distance_pct": -18.93536,
+    "signals": [
+     {
+      "model": "multi_timeframe_confluence",
+      "timeframe": "1M",
+      "direction": "up",
+      "status": "watch",
+      "score": 70,
+      "caveats": [
+       "出世前已涨 1880%（>50%）：原文规定不追高，只做相对低位拐点",
+       "现价未回到原点低点附近（>+15%），大周期共振买点未到，仅作跟踪"
+      ]
+     },
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "PORTAL",
+    "price": 0.01303,
+    "price_source": "binance",
+    "price_time": 1796024539.454,
     "total_score": 15.7,
     "technical_score": 6.8,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": 39531708,
-    "ath_distance_pct": -66.93442,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [
+     {
+      "model": "price_k",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "price_k",
+      "score": 68,
+      "caveats": [
+       "价K已出现，13确认未开始"
+      ]
+     },
+     {
+      "model": "breakout",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "failed",
+      "score": 40,
+      "caveats": [
+       "假突破：收盘价跌回突破K线最低点下方，趋势延续失败"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "ELSA",
+    "price": 0.12143,
+    "price_source": "kucoin",
+    "price_time": 1796024527.641,
+    "total_score": 15.3,
+    "technical_score": 6.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 37170983,
+    "ath_distance_pct": -69.73482,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：②实体一根比一根大）——原文：一条不符合就不做"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "AVA",
+    "price": 0.2437,
+    "price_source": "binance",
+    "price_time": 1796024590.894,
+    "total_score": 15.3,
+    "technical_score": 6.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 17090647,
+    "ath_distance_pct": -96.22284,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "CAKE",
+    "price": 1.543,
+    "price_source": "binance",
+    "price_time": 1796024601.79,
+    "total_score": 15.3,
+    "technical_score": 6.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 540465869,
+    "ath_distance_pct": -96.49451,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：①三根阳线、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     },
+     {
+      "model": "one_plus_three",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 45,
+      "caveats": [
+       "计数进行中（5/3），9天窗口还剩 1 天；小一/小二已确立，差小三创新高"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "LISTA",
+    "price": 0.099,
+    "price_source": "binance",
+    "price_time": 1796024598.349,
+    "total_score": 12.6,
+    "technical_score": 6.0,
+    "fundamental_score": 0.0,
+    "risk_score": 38.0,
+    "market_cap_usd": 42393893,
+    "ath_distance_pct": -88.30448,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     },
+     {
+      "model": "breakout",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "failed",
+      "score": 40,
+      "caveats": [
+       "假突破：收盘价跌回突破K线最低点下方，趋势延续失败"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": [
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for LISTA"
+    ]
+   },
+   {
+    "symbol": "HEI",
+    "price": 0.0824,
+    "price_source": "binance",
+    "price_time": 1796024601.959,
+    "total_score": 12.6,
+    "technical_score": 6.0,
+    "fundamental_score": 0.0,
+    "risk_score": 38.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     },
+     {
+      "model": "one_plus_three",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 45,
+      "caveats": [
+       "计数进行中（4/3），9天窗口还剩 4 天；小一/小二已确立，差小三创新高"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": [
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for HEI"
+    ]
+   },
+   {
+    "symbol": "HAEDAL",
+    "price": 0.01738,
+    "price_source": "binance",
+    "price_time": 1796024609.798,
+    "total_score": 12.6,
+    "technical_score": 6.0,
+    "fundamental_score": 0.0,
+    "risk_score": 38.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": [
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for HAEDAL"
+    ]
+   },
+   {
+    "symbol": "U",
+    "price": 1.0003,
+    "price_source": "binance",
+    "price_time": 1796024506.41,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 1605732423,
+    "ath_distance_pct": -0.82825,
+    "signals": [
+     {
+      "model": "breakout",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "failed",
+      "score": 40,
+      "caveats": [
+       "假突破：收盘价跌回突破K线最低点下方，趋势延续失败"
+      ]
+     },
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "invalid",
+      "score": 40,
+      "caveats": [
+       "黑马陨落/主力放弃：出世最低点被收盘价跌破，原文规定无条件离场，不再跟踪"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "MARSCOIN",
+    "price": 0.0355,
+    "price_source": "binance",
+    "price_time": 1796024548.584,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 35270985,
+    "ath_distance_pct": -86.59419,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "QNT",
+    "price": 135.94,
+    "price_source": "binance",
+    "price_time": 1796024572.566,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 1977218805,
+    "ath_distance_pct": -68.22028,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "ANTB",
+    "price": 95.33,
+    "price_source": "binance",
+    "price_time": 1796024580.631,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 14309289,
+    "ath_distance_pct": -0.06024,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "AAPLX",
+    "price": 360.67,
+    "price_source": "kucoin",
+    "price_time": 1796024585.269,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 13262821,
+    "ath_distance_pct": -0.34407,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "ANTX",
+    "price": 95.26,
+    "price_source": "kucoin",
+    "price_time": 1796024585.986,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "INFI",
+    "price": 0.0662,
+    "price_source": "kucoin",
+    "price_time": 1796024588.349,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "TEA",
+    "price": 3.207e-05,
+    "price_source": "kucoin",
+    "price_time": 1796024592.96,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "KCS",
+    "price": 6.01,
+    "price_source": "kucoin",
+    "price_time": 1796024593.823,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 837917568,
+    "ath_distance_pct": -79.18858,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "FIGHT",
+    "price": 0.013031,
+    "price_source": "kucoin",
+    "price_time": 1796024594.06,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "XMR",
+    "price": 410.11,
+    "price_source": "kraken",
+    "price_time": 1796024596.144,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 7705693027,
+    "ath_distance_pct": -48.72257,
+    "signals": [
+     {
+      "model": "price_k",
+      "timeframe": "1D",
+      "direction": "down",
+      "status": "confirmed_13",
+      "score": 92,
+      "caveats": []
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "币安人生",
+    "price": 0.4494,
+    "price_source": "binance",
+    "price_time": 1796024592.885,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 447297786,
+    "ath_distance_pct": -49.97801,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "JUV",
+    "price": 0.221,
+    "price_source": "binance",
+    "price_time": 1796024598.887,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "AKE",
+    "price": 0.0008285,
+    "price_source": "kucoin",
+    "price_time": 1796024605.705,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 18747915,
+    "ath_distance_pct": -99.43922,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "ERA",
+    "price": 0.059,
+    "price_source": "binance",
+    "price_time": 1796024605.929,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "STAY",
+    "price": 6.8e-06,
+    "price_source": "kucoin",
+    "price_time": 1796024607.664,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "GNOT",
+    "price": 0.04607,
+    "price_source": "kucoin",
+    "price_time": 1796024607.912,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 14696588,
+    "ath_distance_pct": -64.44054,
+    "signals": [
+     {
+      "model": "price_k",
+      "timeframe": "1D",
+      "direction": "down",
+      "status": "price_k",
+      "score": 68,
+      "caveats": [
+       "价K已出现，13确认未开始"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "SWARM",
+    "price": 0.06403,
+    "price_source": "kucoin",
+    "price_time": 1796024608.582,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "FF",
+    "price": 0.08704,
+    "price_source": "binance",
+    "price_time": 1796024605.774,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 311261736,
+    "ath_distance_pct": -88.61263,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "CASHCAT",
+    "price": 0.0592,
+    "price_source": "kucoin",
+    "price_time": 1796024609.342,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 58350298,
+    "ath_distance_pct": -81.15188,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "USELESS",
+    "price": 0.07736,
+    "price_source": "kucoin",
+    "price_time": 1796024609.774,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 76576889,
+    "ath_distance_pct": -82.37316,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "LAPTOP",
+    "price": 0.01606,
+    "price_source": "kucoin",
+    "price_time": 1796024611.406,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "RAIN",
+    "price": 0.002915,
+    "price_source": "kucoin",
+    "price_time": 1796024611.651,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 2087510664,
+    "ath_distance_pct": -84.98765,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "1000CAT",
+    "price": 0.001406,
+    "price_source": "binance",
+    "price_time": 1796024611.661,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "OPG",
+    "price": 0.1578,
+    "price_source": "binance",
+    "price_time": 1796024602.526,
+    "total_score": 10.3,
+    "technical_score": 6.8,
+    "fundamental_score": 0.0,
+    "risk_score": 56.0,
+    "market_cap_usd": 38996854,
+    "ath_distance_pct": -67.38307,
     "signals": [
      {
       "model": "price_k",
@@ -591,19 +1404,22 @@
      }
     ],
     "trade_plan": null,
-    "data_warnings": []
+    "data_warnings": [
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for OPG",
+     "价格仅有 1 个来源，未达到 2 源交叉验证要求"
+    ]
    },
    {
     "symbol": "牛来",
-    "price": 0.04816,
+    "price": 0.04793,
     "price_source": "binance",
-    "price_time": 1796023228.534,
-    "total_score": 15.3,
+    "price_time": 1796024588.643,
+    "total_score": 9.9,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 48216707,
-    "ath_distance_pct": -70.32002,
+    "risk_score": 56.0,
+    "market_cap_usd": 47691202,
+    "ath_distance_pct": -70.64111,
     "signals": [
      {
       "model": "dark_horse",
@@ -627,17 +1443,49 @@
      }
     ],
     "trade_plan": null,
-    "data_warnings": []
+    "data_warnings": [
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for 牛来",
+     "价格仅有 1 个来源，未达到 2 源交叉验证要求"
+    ]
    },
    {
-    "symbol": "AVA",
-    "price": 0.2438,
-    "price_source": "binance",
-    "price_time": 1796023232.03,
-    "total_score": 15.3,
+    "symbol": "KONET",
+    "price": 0.00633,
+    "price_source": "kucoin",
+    "price_time": 1796024608.017,
+    "total_score": 9.9,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
-    "risk_score": 20.0,
+    "risk_score": 56.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": [
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for KONET",
+     "价格仅有 1 个来源，未达到 2 源交叉验证要求"
+    ]
+   },
+   {
+    "symbol": "MHA",
+    "price": 0.012521,
+    "price_source": "kucoin",
+    "price_time": 1796024612.937,
+    "total_score": 9.9,
+    "technical_score": 6.0,
+    "fundamental_score": 0.0,
+    "risk_score": 56.0,
     "market_cap_usd": null,
     "ath_distance_pct": null,
     "signals": [
@@ -650,107 +1498,6 @@
       "caveats": [
        "黑马出世候选（差条件：④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
       ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "LISTA",
-    "price": 0.0994,
-    "price_source": "binance",
-    "price_time": 1796023227.517,
-    "total_score": 15.3,
-    "technical_score": 6.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 42280129,
-    "ath_distance_pct": -88.31941,
-    "signals": [
-     {
-      "model": "dark_horse",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 60,
-      "caveats": [
-       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
-      ]
-     },
-     {
-      "model": "breakout",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "failed",
-      "score": 40,
-      "caveats": [
-       "假突破：收盘价跌回突破K线最低点下方，趋势延续失败"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "JST",
-    "price": 0.1568,
-    "price_source": "binance",
-    "price_time": 1796023225.785,
-    "total_score": 13.1,
-    "technical_score": 7.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [
-     {
-      "model": "multi_timeframe_confluence",
-      "timeframe": "1M",
-      "direction": "up",
-      "status": "watch",
-      "score": 70,
-      "caveats": [
-       "出世前已涨 1880%（>50%）：原文规定不追高，只做相对低位拐点",
-       "现价未回到原点低点附近（>+15%），大周期共振买点未到，仅作跟踪"
-      ]
-     },
-     {
-      "model": "dark_horse",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 60,
-      "caveats": [
-       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": [
-     "交叉核价源 coingecko 不可用: HttpError"
-    ]
-   },
-   {
-    "symbol": "PORTAL",
-    "price": 0.01294,
-    "price_source": "binance",
-    "price_time": 1796023199.346,
-    "total_score": 13.0,
-    "technical_score": 6.8,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [
-     {
-      "model": "price_k",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "price_k",
-      "score": 68,
-      "caveats": [
-       "价K已出现，13确认未开始"
-      ]
      },
      {
       "model": "breakout",
@@ -765,56 +1512,19 @@
     ],
     "trade_plan": null,
     "data_warnings": [
-     "交叉核价源 coingecko 不可用: HttpError"
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for MHA",
+     "价格仅有 1 个来源，未达到 2 源交叉验证要求"
     ]
    },
    {
-    "symbol": "HEI",
-    "price": 0.0821,
-    "price_source": "binance",
-    "price_time": 1796023238.729,
-    "total_score": 12.6,
+    "symbol": "SWARMS",
+    "price": 0.00752,
+    "price_source": "kucoin",
+    "price_time": 1796024614.839,
+    "total_score": 9.9,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [
-     {
-      "model": "dark_horse",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 60,
-      "caveats": [
-       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
-      ]
-     },
-     {
-      "model": "one_plus_three",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 45,
-      "caveats": [
-       "计数进行中（4/3），9天窗口还剩 4 天；小一/小二已确立，差小三创新高"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": [
-     "交叉核价源 coingecko 不可用: HttpError"
-    ]
-   },
-   {
-    "symbol": "CAKE",
-    "price": 1.55,
-    "price_source": "binance",
-    "price_time": 1796023239.163,
-    "total_score": 12.6,
-    "technical_score": 6.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
+    "risk_score": 56.0,
     "market_cap_usd": null,
     "ath_distance_pct": null,
     "signals": [
@@ -827,248 +1537,19 @@
       "caveats": [
        "黑马出世候选（差条件：①三根阳线、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
       ]
-     },
-     {
-      "model": "one_plus_three",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 45,
-      "caveats": [
-       "计数进行中（5/3），9天窗口还剩 1 天；小一/小二已确立，差小三创新高"
-      ]
      }
     ],
     "trade_plan": null,
     "data_warnings": [
-     "交叉核价源 coingecko 不可用: HttpError"
-    ]
-   },
-   {
-    "symbol": "HAEDAL",
-    "price": 0.01749,
-    "price_source": "binance",
-    "price_time": 1796023242.48,
-    "total_score": 12.6,
-    "technical_score": 6.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [
-     {
-      "model": "dark_horse",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 60,
-      "caveats": [
-       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": [
-     "交叉核价源 coingecko 不可用: HttpError"
-    ]
-   },
-   {
-    "symbol": "U",
-    "price": 1.0003,
-    "price_source": "binance",
-    "price_time": 1796023067.162,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [
-     {
-      "model": "breakout",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "failed",
-      "score": 40,
-      "caveats": [
-       "假突破：收盘价跌回突破K线最低点下方，趋势延续失败"
-      ]
-     },
-     {
-      "model": "dark_horse",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "invalid",
-      "score": 40,
-      "caveats": [
-       "黑马陨落/主力放弃：出世最低点被收盘价跌破，原文规定无条件离场，不再跟踪"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "MARSCOIN",
-    "price": 0.0357,
-    "price_source": "binance",
-    "price_time": 1796023207.723,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 35702068,
-    "ath_distance_pct": -86.43013,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "QNT",
-    "price": 136.67,
-    "price_source": "binance",
-    "price_time": 1796023218.575,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "ANTB",
-    "price": 95.8,
-    "price_source": "binance",
-    "price_time": 1796023222.655,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "币安人生",
-    "price": 0.4465,
-    "price_source": "binance",
-    "price_time": 1796023233.641,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "JUV",
-    "price": 0.221,
-    "price_source": "binance",
-    "price_time": 1796023235.959,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "ERA",
-    "price": 0.0596,
-    "price_source": "binance",
-    "price_time": 1796023239.17,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "FF",
-    "price": 0.08787,
-    "price_source": "binance",
-    "price_time": 1796023237.209,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "EVAA",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": 81252910,
-    "ath_distance_pct": -9.59785,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "ELSA",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": 37861716,
-    "ath_distance_pct": -69.13455,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "PIEVERSE",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for SWARMS",
+     "价格仅有 1 个来源，未达到 2 源交叉验证要求"
     ]
    },
    {
     "symbol": "EUL",
-    "price": 1.176,
+    "price": 1.285,
     "price_source": "binance",
-    "price_time": 1796023202.363,
+    "price_time": 1796024536.35,
     "total_score": 9.3,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
@@ -1078,31 +1559,31 @@
     "signals": [],
     "trade_plan": null,
     "data_warnings": [
-     "交叉核价源 coingecko 不可用: HttpError"
+     "binance/coingecko 价格偏差 4.28%（binance 1.285 / coingecko 1.23），该价格未通过交叉验证"
     ]
    },
    {
-    "symbol": "NVDAON",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
+    "symbol": "INIT",
+    "price": 0.09231,
+    "price_source": "binance",
+    "price_time": 1796024546.066,
     "total_score": 9.3,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 38.0,
-    "market_cap_usd": 35068295,
-    "ath_distance_pct": -37.69531,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
     "signals": [],
     "trade_plan": null,
     "data_warnings": [
-     "扫描失败: KeyError"
+     "binance/kucoin 价格偏差 2.25%（binance 0.09231 / kucoin 0.090234），该价格未通过交叉验证"
     ]
    },
    {
     "symbol": "GAIB",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
+    "price": 0.014572,
+    "price_source": "kucoin",
+    "price_time": 1796024584.063,
     "total_score": 9.3,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
@@ -1112,371 +1593,14 @@
     "signals": [],
     "trade_plan": null,
     "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "KNTQ",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "ADI",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": 62111179,
-    "ath_distance_pct": -19.24393,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "AAPLX",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "BDX",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "ANTX",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "AMZNON",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "TSLAON",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "METAON",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "QQQON",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": 36850039,
-    "ath_distance_pct": -13.63499,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "SPYON",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": 50286462,
-    "ath_distance_pct": -6.48605,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "INFI",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "GOOGLON",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "AAPLON",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "TEA",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "KCS",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "XMR",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "FIGHT",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "RITUAL",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": 44675138,
-    "ath_distance_pct": -66.21854,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "IDOL",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": 54365159,
-    "ath_distance_pct": -48.66953,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "O",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": 84739414,
-    "ath_distance_pct": -56.90368,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "AKE",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
+     "kraken/1W K线拉取失败: HttpError: Kraken error: EQuery:Unknown asset pair"
     ]
    },
    {
     "symbol": "VERITY",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
+    "price": 2.6106,
+    "price_source": "kucoin",
+    "price_time": 1796024606.571,
     "total_score": 9.3,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
@@ -1486,167 +1610,14 @@
     "signals": [],
     "trade_plan": null,
     "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "GNOT",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "KONET",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "SWARM",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "CASHCAT",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": 57648815,
-    "ath_distance_pct": -81.41829,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "USELESS",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": 77428120,
-    "ath_distance_pct": -82.18687,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "ICNT",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": 85289444,
-    "ath_distance_pct": -42.96786,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "LAPTOP",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "RAIN",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
-    ]
-   },
-   {
-    "symbol": "MHA",
-    "price": null,
-    "price_source": "",
-    "price_time": 0.0,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "扫描失败: KeyError"
+     "kraken/1W K线拉取失败: HttpError: Kraken error: EQuery:Unknown asset pair"
     ]
    },
    {
     "symbol": "THE",
-    "price": 0.0308,
+    "price": 0.0303,
     "price_source": "binance",
-    "price_time": 1796023215.776,
+    "price_time": 1796024563.787,
     "total_score": 9.1,
     "technical_score": 4.5,
     "fundamental_score": 0.0,
@@ -1667,21 +1638,21 @@
     ],
     "trade_plan": null,
     "data_warnings": [
-     "交叉核价源 coingecko 不可用: HttpError",
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for THE",
      "价格仅有 1 个来源，未达到 2 源交叉验证要求"
     ]
    },
    {
     "symbol": "DOGE",
-    "price": 0.05794,
+    "price": 0.05778,
     "price_source": "binance",
-    "price_time": 1796023192.459,
+    "price_time": 1796024517.459,
     "total_score": 7.2,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
     "risk_score": 74.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 9058403448,
+    "ath_distance_pct": -92.11129,
     "signals": [
      {
       "model": "dark_horse",
@@ -1706,22 +1677,22 @@
     ],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=DOGEUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=DOGEUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=DOGEUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
     "symbol": "NEAR",
-    "price": 3.007,
+    "price": 2.983,
     "price_source": "binance",
-    "price_time": 1796023199.097,
+    "price_time": 1796024530.949,
     "total_score": 7.2,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
     "risk_score": 74.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 3916126791,
+    "ath_distance_pct": -85.40773,
     "signals": [
      {
       "model": "dark_horse",
@@ -1736,22 +1707,22 @@
     ],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=NEARUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=NEARUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=NEARUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
     "symbol": "SUI",
-    "price": 0.6603,
+    "price": 0.6562,
     "price_source": "binance",
-    "price_time": 1796023207.087,
+    "price_time": 1796024551.065,
     "total_score": 7.2,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
     "risk_score": 74.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 2713556278,
+    "ath_distance_pct": -87.73793,
     "signals": [
      {
       "model": "dark_horse",
@@ -1766,22 +1737,22 @@
     ],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=SUIUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=SUIUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=SUIUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
     "symbol": "LINK",
-    "price": 9.121,
+    "price": 9.081,
     "price_source": "binance",
-    "price_time": 1796023220.439,
+    "price_time": 1796024570.367,
     "total_score": 7.2,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
     "risk_score": 74.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 6965397984,
+    "ath_distance_pct": -82.76328,
     "signals": [
      {
       "model": "dark_horse",
@@ -1796,117 +1767,22 @@
     ],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=LINKUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=LINKUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=LINKUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
-    "symbol": "RWUSD",
-    "price": 0.9999,
-    "price_source": "binance",
-    "price_time": 1796023146.402,
-    "total_score": 6.6,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 56.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "交叉核价源 coingecko 不可用: HttpError",
-     "价格仅有 1 个来源，未达到 2 源交叉验证要求"
-    ]
-   },
-   {
-    "symbol": "INIT",
-    "price": 0.09249,
-    "price_source": "binance",
-    "price_time": 1796023204.967,
-    "total_score": 6.6,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 56.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "交叉核价源 coingecko 不可用: HttpError",
-     "binance/kucoin 价格偏差 1.96%（binance 0.09249 / kucoin 0.090676），该价格未通过交叉验证"
-    ]
-   },
-   {
-    "symbol": "SKDDB",
-    "price": 8.31,
-    "price_source": "binance",
-    "price_time": 1796023247.739,
-    "total_score": 6.6,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 56.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [
-     {
-      "model": "breakout",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "failed",
-      "score": 40,
-      "caveats": [
-       "假突破：收盘价跌回突破K线最低点下方，趋势延续失败"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": [
-     "交叉核价源 coingecko 不可用: HttpError",
-     "价格仅有 1 个来源，未达到 2 源交叉验证要求"
-    ]
-   },
-   {
-    "symbol": "BCH",
-    "price": 211.6,
-    "price_source": "binance",
-    "price_time": 1796023225.481,
-    "total_score": 6.4,
-    "technical_score": 4.5,
+    "symbol": "KNTQ",
+    "price": 0.2471,
+    "price_source": "kucoin",
+    "price_time": 1796024585.029,
+    "total_score": 7.2,
+    "technical_score": 6.0,
     "fundamental_score": 0.0,
     "risk_score": 74.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [
-     {
-      "model": "one_plus_three",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 45,
-      "caveats": [
-       "计数进行中（5/3），9天窗口还剩 0 天；小一/小二已确立，差小三创新高"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
-    ]
-   },
-   {
-    "symbol": "SOL",
-    "price": 72.08,
-    "price_source": "binance",
-    "price_time": 1796023073.741,
-    "total_score": 4.5,
-    "technical_score": 6.0,
-    "fundamental_score": 0.0,
-    "risk_score": 92.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 92845362,
+    "ath_distance_pct": -58.59156,
     "signals": [
      {
       "model": "dark_horse",
@@ -1915,60 +1791,28 @@
       "status": "candidate",
       "score": 60,
       "caveats": [
-       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+       "黑马出世候选（差条件：②实体一根比一根大、⑤最高价依次抬高）——原文：一条不符合就不做"
       ]
      }
     ],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError",
-     "交叉核价源 coingecko 不可用: HttpError"
-    ]
-   },
-   {
-    "symbol": "HYPE",
-    "price": 67.36,
-    "price_source": "binance",
-    "price_time": 1796023073.703,
-    "total_score": 4.5,
-    "technical_score": 6.0,
-    "fundamental_score": 0.0,
-    "risk_score": 92.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [
-     {
-      "model": "dark_horse",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 60,
-      "caveats": [
-       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError",
-     "交叉核价源 coingecko 不可用: HttpError"
+     "kraken/1W K线拉取失败: HttpError: Kraken error: EQuery:Unknown asset pair",
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for KNTQ",
+     "价格仅有 1 个来源，未达到 2 源交叉验证要求"
     ]
    },
    {
     "symbol": "OP",
-    "price": 0.0692,
+    "price": 0.0695,
     "price_source": "binance",
-    "price_time": 1796023233.679,
-    "total_score": 4.5,
+    "price_time": 1796024595.012,
+    "total_score": 7.2,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
-    "risk_score": 92.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "risk_score": 74.0,
+    "market_cap_usd": 158800399,
+    "ath_distance_pct": -98.56901,
     "signals": [
      {
       "model": "price_k",
@@ -1991,54 +1835,22 @@
     ],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError",
-     "交叉核价源 coingecko 不可用: HttpError"
-    ]
-   },
-   {
-    "symbol": "ONDO",
-    "price": 0.278,
-    "price_source": "binance",
-    "price_time": 1796023239.048,
-    "total_score": 4.5,
-    "technical_score": 6.0,
-    "fundamental_score": 0.0,
-    "risk_score": 92.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [
-     {
-      "model": "dark_horse",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 60,
-      "caveats": [
-       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError",
-     "交叉核价源 coingecko 不可用: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=OPUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=OPUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=OPUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
     "symbol": "TAO",
-    "price": 185.5,
+    "price": 184.9,
     "price_source": "binance",
-    "price_time": 1796023239.105,
-    "total_score": 4.5,
+    "price_time": 1796024600.293,
+    "total_score": 7.2,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
-    "risk_score": 92.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "risk_score": 74.0,
+    "market_cap_usd": 2164449504,
+    "ath_distance_pct": -75.65035,
     "signals": [
      {
       "model": "dark_horse",
@@ -2063,23 +1875,22 @@
     ],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError",
-     "交叉核价源 coingecko 不可用: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=TAOUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=TAOUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=TAOUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
-    "symbol": "ARB",
-    "price": 0.109,
+    "symbol": "ONDO",
+    "price": 0.277,
     "price_source": "binance",
-    "price_time": 1796023240.947,
-    "total_score": 4.5,
+    "price_time": 1796024601.766,
+    "total_score": 7.2,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
-    "risk_score": 92.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "risk_score": 74.0,
+    "market_cap_usd": 1346114520,
+    "ath_distance_pct": -87.08283,
     "signals": [
      {
       "model": "dark_horse",
@@ -2094,23 +1905,130 @@
     ],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError",
-     "交叉核价源 coingecko 不可用: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ONDOUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ONDOUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ONDOUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
-    "symbol": "ETH",
-    "price": 1672.28,
+    "symbol": "ARB",
+    "price": 0.109,
     "price_source": "binance",
-    "price_time": 1796023072.995,
-    "total_score": 3.9,
-    "technical_score": 0.0,
+    "price_time": 1796024604.061,
+    "total_score": 7.2,
+    "technical_score": 6.0,
     "fundamental_score": 0.0,
     "risk_score": 74.0,
+    "market_cap_usd": 761371362,
+    "ath_distance_pct": -95.44809,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": [
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ARBUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ARBUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ARBUSDT&interval=M&limit=80&end=None -> HTTP 403"
+    ]
+   },
+   {
+    "symbol": "SOL",
+    "price": 71.51,
+    "price_source": "binance",
+    "price_time": 1796024370.725,
+    "total_score": 7.2,
+    "technical_score": 6.0,
+    "fundamental_score": 0.0,
+    "risk_score": 74.0,
+    "market_cap_usd": 42407590314,
+    "ath_distance_pct": -75.59965,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": [
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=SOLUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=SOLUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=SOLUSDT&interval=M&limit=80&end=None -> HTTP 403"
+    ]
+   },
+   {
+    "symbol": "AVAX",
+    "price": 6.41,
+    "price_source": "binance",
+    "price_time": 1796024609.005,
+    "total_score": 7.2,
+    "technical_score": 6.0,
+    "fundamental_score": 0.0,
+    "risk_score": 74.0,
+    "market_cap_usd": 2856428156,
+    "ath_distance_pct": -95.58953,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": [
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=AVAXUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=AVAXUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=AVAXUSDT&interval=M&limit=80&end=None -> HTTP 403"
+    ]
+   },
+   {
+    "symbol": "RWUSD",
+    "price": 1.0,
+    "price_source": "binance",
+    "price_time": 1796024517.39,
+    "total_score": 6.6,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 56.0,
     "market_cap_usd": null,
     "ath_distance_pct": null,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": [
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for RWUSD",
+     "价格仅有 1 个来源，未达到 2 源交叉验证要求"
+    ]
+   },
+   {
+    "symbol": "ADI",
+    "price": 7.1876,
+    "price_source": "kucoin",
+    "price_time": 1796024585.133,
+    "total_score": 6.6,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 56.0,
+    "market_cap_usd": 62140138,
+    "ath_distance_pct": -19.20721,
     "signals": [
      {
       "model": "price_k",
@@ -2119,47 +2037,261 @@
       "status": "price_k",
       "score": 68,
       "caveats": [
-       "价K已出现，13确认未完成（小一/小二进度 11/3，无时间限制）"
+       "价K已出现，13确认未完成（小一/小二进度 12/3，无时间限制）"
       ]
      }
     ],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for ADI",
+     "价格仅有 1 个来源，未达到 2 源交叉验证要求"
+    ]
+   },
+   {
+    "symbol": "BDX",
+    "price": 0.0627,
+    "price_source": "kucoin",
+    "price_time": 1796024585.858,
+    "total_score": 6.6,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 56.0,
+    "market_cap_usd": 492037459,
+    "ath_distance_pct": -86.13457,
+    "signals": [
+     {
+      "model": "price_k",
+      "timeframe": "1D",
+      "direction": "down",
+      "status": "price_k",
+      "score": 68,
+      "caveats": [
+       "价K已出现，13确认未完成（小一/小二进度 3/3，无时间限制）"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": [
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for BDX",
+     "价格仅有 1 个来源，未达到 2 源交叉验证要求"
+    ]
+   },
+   {
+    "symbol": "RITUAL",
+    "price": 0.02473,
+    "price_source": "kucoin",
+    "price_time": 1796024596.906,
+    "total_score": 6.6,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 56.0,
+    "market_cap_usd": 44324838,
+    "ath_distance_pct": -66.44383,
+    "signals": [
+     {
+      "model": "price_k",
+      "timeframe": "1D",
+      "direction": "down",
+      "status": "confirmed_13",
+      "score": 92,
+      "caveats": []
+     },
+     {
+      "model": "strong_gets_stronger",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "invalid",
+      "score": 40,
+      "caveats": [
+       "已跌破参（最后攻击阳线）最低点：上涨可能结束，不买"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": [
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for RITUAL",
+     "价格仅有 1 个来源，未达到 2 源交叉验证要求"
+    ]
+   },
+   {
+    "symbol": "IDOL",
+    "price": 0.02372,
+    "price_source": "kucoin",
+    "price_time": 1796024599.591,
+    "total_score": 6.6,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 56.0,
+    "market_cap_usd": 53811710,
+    "ath_distance_pct": -49.19219,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "invalid",
+      "score": 40,
+      "caveats": [
+       "黑马陨落/主力放弃：出世最低点被收盘价跌破，原文规定无条件离场，不再跟踪"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": [
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for IDOL",
+     "价格仅有 1 个来源，未达到 2 源交叉验证要求"
+    ]
+   },
+   {
+    "symbol": "SKDDB",
+    "price": 8.31,
+    "price_source": "binance",
+    "price_time": 1796024614.468,
+    "total_score": 6.6,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 56.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [
+     {
+      "model": "breakout",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "failed",
+      "score": 40,
+      "caveats": [
+       "假突破：收盘价跌回突破K线最低点下方，趋势延续失败"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": [
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for SKDDB",
+     "价格仅有 1 个来源，未达到 2 源交叉验证要求"
+    ]
+   },
+   {
+    "symbol": "WLD",
+    "price": 0.2432,
+    "price_source": "binance",
+    "price_time": 1796024594.115,
+    "total_score": 6.4,
+    "technical_score": 4.5,
+    "fundamental_score": 0.0,
+    "risk_score": 74.0,
+    "market_cap_usd": 924124769,
+    "ath_distance_pct": -97.93305,
+    "signals": [
+     {
+      "model": "one_plus_three",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 45,
+      "caveats": [
+       "计数进行中（5/3），9天窗口还剩 1 天；小一/小二已确立，差小三创新高"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": [
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=WLDUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=WLDUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=WLDUSDT&interval=M&limit=80&end=None -> HTTP 403"
+    ]
+   },
+   {
+    "symbol": "ROBO",
+    "price": 0.00358,
+    "price_source": "binance",
+    "price_time": 1796024605.486,
+    "total_score": 6.4,
+    "technical_score": 4.5,
+    "fundamental_score": 0.0,
+    "risk_score": 74.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [
+     {
+      "model": "one_plus_three",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 45,
+      "caveats": [
+       "计数进行中（2/3），9天窗口还剩 6 天；小一/小二已确立，差小三创新高"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": [
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ROBOUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ROBOUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ROBOUSDT&interval=M&limit=80&end=None -> HTTP 403"
+    ]
+   },
+   {
+    "symbol": "HYPE",
+    "price": 66.55,
+    "price_source": "binance",
+    "price_time": 1796024369.71,
+    "total_score": 4.5,
+    "technical_score": 6.0,
+    "fundamental_score": 0.0,
+    "risk_score": 92.0,
+    "market_cap_usd": 15835683572,
+    "ath_distance_pct": -31.97697,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": [
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=HYPEUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=HYPEUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=HYPEUSDT&interval=M&limit=80&end=None -> HTTP 403",
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for HYPE"
     ]
    },
    {
     "symbol": "XRP",
-    "price": 0.9464,
+    "price": 0.9416,
     "price_source": "binance",
-    "price_time": 1796023191.229,
+    "price_time": 1796024522.296,
     "total_score": 3.9,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 74.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 59707854569,
+    "ath_distance_pct": -74.22002,
     "signals": [],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=XRPUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=XRPUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=XRPUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
     "symbol": "PEPE",
-    "price": 3.55e-06,
+    "price": 3.53e-06,
     "price_source": "binance",
-    "price_time": 1796023194.917,
+    "price_time": 1796024525.918,
     "total_score": 3.9,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 74.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 1485518836,
+    "ath_distance_pct": -87.40144,
     "signals": [
      {
       "model": "price_k",
@@ -2172,41 +2304,69 @@
     ],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=PEPEUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=PEPEUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=PEPEUSDT&interval=M&limit=80&end=None -> HTTP 403"
+    ]
+   },
+   {
+    "symbol": "WLFI",
+    "price": 0.0137,
+    "price_source": "binance",
+    "price_time": 1796024543.164,
+    "total_score": 3.9,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 74.0,
+    "market_cap_usd": 435116520,
+    "ath_distance_pct": -95.85251,
+    "signals": [
+     {
+      "model": "price_k",
+      "timeframe": "1D",
+      "direction": "down",
+      "status": "confirmed_13",
+      "score": 92,
+      "caveats": []
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": [
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=WLFIUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=WLFIUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=WLFIUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
     "symbol": "TRUMP",
-    "price": 0.706,
+    "price": 0.705,
     "price_source": "binance",
-    "price_time": 1796023210.677,
+    "price_time": 1796024553.615,
     "total_score": 3.9,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 74.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 206602148,
+    "ath_distance_pct": -99.04257,
     "signals": [],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=TRUMPUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=TRUMPUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=TRUMPUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
     "symbol": "TRX",
-    "price": 0.2986,
+    "price": 0.2984,
     "price_source": "binance",
-    "price_time": 1796023212.947,
+    "price_time": 1796024562.181,
     "total_score": 3.9,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 74.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 28332654823,
+    "ath_distance_pct": -30.89755,
     "signals": [
      {
       "model": "price_k",
@@ -2221,22 +2381,22 @@
     ],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=TRXUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=TRXUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=TRXUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
     "symbol": "UNI",
-    "price": 4.682,
+    "price": 4.659,
     "price_source": "binance",
-    "price_time": 1796023217.058,
+    "price_time": 1796024568.889,
     "total_score": 3.9,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 74.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 2826839243,
+    "ath_distance_pct": -89.6314,
     "signals": [
      {
       "model": "price_k",
@@ -2251,155 +2411,244 @@
     ],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
-    ]
-   },
-   {
-    "symbol": "BTC",
-    "price": 60017.92,
-    "price_source": "binance",
-    "price_time": 1796023073.002,
-    "total_score": 3.9,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 74.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=UNIUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=UNIUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=UNIUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
     "symbol": "BNB",
-    "price": 555.65,
+    "price": 554.13,
     "price_source": "binance",
-    "price_time": 1796023224.104,
+    "price_time": 1796024584.087,
     "total_score": 3.9,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 74.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 72770826052,
+    "ath_distance_pct": -59.60928,
     "signals": [],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=BNBUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=BNBUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=BNBUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
     "symbol": "FIL",
-    "price": 0.5212,
+    "price": 0.5205,
     "price_source": "binance",
-    "price_time": 1796023226.106,
+    "price_time": 1796024588.809,
     "total_score": 3.9,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 74.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 444179440,
+    "ath_distance_pct": -99.78047,
     "signals": [],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=FILUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=FILUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=FILUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
     "symbol": "PUMP",
-    "price": 0.002677,
+    "price": 0.002656,
     "price_source": "binance",
-    "price_time": 1796023227.088,
+    "price_time": 1796024589.249,
     "total_score": 3.9,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 74.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 933248837,
+    "ath_distance_pct": -69.91569,
     "signals": [],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=PUMPUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=PUMPUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=PUMPUSDT&interval=M&limit=80&end=None -> HTTP 403"
+    ]
+   },
+   {
+    "symbol": "BTC",
+    "price": 59567.53,
+    "price_source": "binance",
+    "price_time": 1796024370.003,
+    "total_score": 3.9,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 74.0,
+    "market_cap_usd": 1198863966825,
+    "ath_distance_pct": -52.73486,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": [
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=BTCUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=BTCUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=BTCUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
     "symbol": "DOT",
     "price": 0.636,
     "price_source": "binance",
-    "price_time": 1796023235.559,
+    "price_time": 1796024596.943,
     "total_score": 3.9,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 74.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 1089339517,
+    "ath_distance_pct": -98.84433,
     "signals": [],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=DOTUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=DOTUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=DOTUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
     "symbol": "SHIB",
     "price": 3.62e-06,
     "price_source": "binance",
-    "price_time": 1796023232.728,
+    "price_time": 1796024595.343,
     "total_score": 3.9,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 74.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 2126492025,
+    "ath_distance_pct": -95.81136,
     "signals": [],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=SHIBUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=SHIBUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=SHIBUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
-    "symbol": "FOGO",
-    "price": 0.00154,
+    "symbol": "XLM",
+    "price": 0.122,
     "price_source": "binance",
-    "price_time": 1796023234.271,
+    "price_time": 1796024604.781,
     "total_score": 3.9,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 74.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 4316214365,
+    "ath_distance_pct": -86.10936,
     "signals": [],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=XLMUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=XLMUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=XLMUSDT&interval=M&limit=80&end=None -> HTTP 403"
+    ]
+   },
+   {
+    "symbol": "ENA",
+    "price": 0.1014,
+    "price_source": "binance",
+    "price_time": 1796024606.551,
+    "total_score": 3.9,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 74.0,
+    "market_cap_usd": 1364766222,
+    "ath_distance_pct": -93.33902,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": [
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ENAUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ENAUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ENAUSDT&interval=M&limit=80&end=None -> HTTP 403"
+    ]
+   },
+   {
+    "symbol": "KITE",
+    "price": 0.1255,
+    "price_source": "binance",
+    "price_time": 1796024608.761,
+    "total_score": 3.9,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 74.0,
+    "market_cap_usd": 299693607,
+    "ath_distance_pct": -60.80275,
+    "signals": [
+     {
+      "model": "breakout",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "failed",
+      "score": 40,
+      "caveats": [
+       "假突破：收盘价跌回突破K线最低点下方，趋势延续失败"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": [
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=KITEUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=KITEUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=KITEUSDT&interval=M&limit=80&end=None -> HTTP 403"
+    ]
+   },
+   {
+    "symbol": "BLUR",
+    "price": 0.00406,
+    "price_source": "binance",
+    "price_time": 1796024609.956,
+    "total_score": 3.9,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 74.0,
+    "market_cap_usd": 11952710,
+    "ath_distance_pct": -99.91905,
+    "signals": [
+     {
+      "model": "breakout",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "failed",
+      "score": 40,
+      "caveats": [
+       "假突破：收盘价跌回突破K线最低点下方，趋势延续失败"
+      ]
+     },
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "invalid",
+      "score": 40,
+      "caveats": [
+       "黑马陨落/主力放弃：出世最低点被收盘价跌破，原文规定无条件离场，不再跟踪"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": [
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=BLURUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=BLURUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=BLURUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
     "symbol": "SPACE",
-    "price": 0.005527,
+    "price": 0.005591,
     "price_source": "kucoin",
-    "price_time": 1796023243.209,
+    "price_time": 1796024609.448,
     "total_score": 3.7,
     "technical_score": 6.8,
     "fundamental_score": 0.0,
     "risk_score": 100.0,
-    "market_cap_usd": 36602997,
-    "ath_distance_pct": -78.42137,
+    "market_cap_usd": 36457698,
+    "ath_distance_pct": -78.50704,
     "signals": [
      {
       "model": "price_k",
@@ -2424,25 +2673,24 @@
     ],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "kraken/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "kraken/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError",
-     "kucoin/coingecko 价格偏差 1.63%（kucoin 0.005527 / coingecko 0.00561717），该价格未通过交叉验证"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=SPACEUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "kraken/1D K线拉取失败: HttpError: Kraken error: EQuery:Unknown asset pair",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=SPACEUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "kraken/1W K线拉取失败: HttpError: Kraken error: EQuery:Unknown asset pair",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=SPACEUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
-    "symbol": "WLD",
-    "price": 0.2433,
+    "symbol": "BCH",
+    "price": 210.7,
     "price_source": "binance",
-    "price_time": 1796023233.038,
+    "price_time": 1796024588.632,
     "total_score": 3.7,
     "technical_score": 4.5,
     "fundamental_score": 0.0,
     "risk_score": 92.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 4238758980,
+    "ath_distance_pct": -94.43622,
     "signals": [
      {
       "model": "one_plus_three",
@@ -2451,54 +2699,23 @@
       "status": "candidate",
       "score": 45,
       "caveats": [
-       "计数进行中（5/3），9天窗口还剩 1 天；小一/小二已确立，差小三创新高"
+       "计数进行中（5/3），9天窗口还剩 0 天；小一/小二已确立，差小三创新高"
       ]
      }
     ],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError",
-     "交叉核价源 coingecko 不可用: HttpError"
-    ]
-   },
-   {
-    "symbol": "ROBO",
-    "price": 0.00358,
-    "price_source": "binance",
-    "price_time": 1796023243.479,
-    "total_score": 3.7,
-    "technical_score": 4.5,
-    "fundamental_score": 0.0,
-    "risk_score": 92.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [
-     {
-      "model": "one_plus_three",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 45,
-      "caveats": [
-       "计数进行中（2/3），9天窗口还剩 6 天；小一/小二已确立，差小三创新高"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError",
-     "交叉核价源 coingecko 不可用: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=BCHUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=BCHUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=BCHUSDT&interval=M&limit=80&end=None -> HTTP 403",
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for BCH"
     ]
    },
    {
     "symbol": "CFG",
-    "price": 0.0561,
+    "price": 0.0556,
     "price_source": "binance",
-    "price_time": 1796023239.441,
+    "price_time": 1796024611.266,
     "total_score": 3.7,
     "technical_score": 4.5,
     "fundamental_score": 0.0,
@@ -2519,17 +2736,17 @@
     ],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError",
-     "交叉核价源 coingecko 不可用: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=CFGUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=CFGUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=CFGUSDT&interval=M&limit=80&end=None -> HTTP 403",
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for CFG"
     ]
    },
    {
     "symbol": "SSV",
-    "price": 2.315,
+    "price": 2.296,
     "price_source": "binance",
-    "price_time": 1796023247.274,
+    "price_time": 1796024616.155,
     "total_score": 3.7,
     "technical_score": 4.5,
     "fundamental_score": 0.0,
@@ -2560,23 +2777,23 @@
     ],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError",
-     "交叉核价源 coingecko 不可用: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=SSVUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=SSVUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=SSVUSDT&interval=M&limit=80&end=None -> HTTP 403",
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for SSV"
     ]
    },
    {
     "symbol": "NES",
-    "price": 0.27786,
+    "price": 0.27627,
     "price_source": "kucoin",
-    "price_time": 1796023247.305,
+    "price_time": 1796024613.791,
     "total_score": 3.3,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
     "risk_score": 100.0,
-    "market_cap_usd": 82911047,
-    "ath_distance_pct": -21.64154,
+    "market_cap_usd": 82978201,
+    "ath_distance_pct": -21.6071,
     "signals": [
      {
       "model": "dark_horse",
@@ -2601,164 +2818,93 @@
     ],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "kraken/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "kraken/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError",
-     "kucoin/okx 价格偏差 1.09%（kucoin 0.27786 / okx 0.2809），该价格未通过交叉验证"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=NESUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "kraken/1D K线拉取失败: HttpError: Kraken error: EQuery:Unknown asset pair",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=NESUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "kraken/1W K线拉取失败: HttpError: Kraken error: EQuery:Unknown asset pair",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=NESUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
-    "symbol": "WLFI",
-    "price": 0.0138,
+    "symbol": "ZEC",
+    "price": 757.87,
     "price_source": "binance",
-    "price_time": 1796023202.055,
+    "price_time": 1796024369.475,
     "total_score": 1.2,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 92.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 12959144401,
+    "ath_distance_pct": -76.21489,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": [
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ZECUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ZECUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ZECUSDT&interval=M&limit=80&end=None -> HTTP 403",
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for ZEC"
+    ]
+   },
+   {
+    "symbol": "ETH",
+    "price": 1660.89,
+    "price_source": "binance",
+    "price_time": 1796024370.013,
+    "total_score": 1.2,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 92.0,
+    "market_cap_usd": 203120232754,
+    "ath_distance_pct": -66.41147,
     "signals": [
      {
       "model": "price_k",
       "timeframe": "1D",
       "direction": "down",
-      "status": "confirmed_13",
-      "score": 92,
-      "caveats": []
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError",
-     "binance/kucoin 价格偏差 1.45%（binance 0.0138 / kucoin 0.014），该价格未通过交叉验证"
-    ]
-   },
-   {
-    "symbol": "ZEC",
-    "price": 764.9,
-    "price_source": "binance",
-    "price_time": 1796023073.455,
-    "total_score": 1.2,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 92.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError",
-     "交叉核价源 coingecko 不可用: HttpError"
-    ]
-   },
-   {
-    "symbol": "KITE",
-    "price": 0.1253,
-    "price_source": "binance",
-    "price_time": 1796023243.312,
-    "total_score": 1.2,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 92.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [
-     {
-      "model": "breakout",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "failed",
-      "score": 40,
+      "status": "price_k",
+      "score": 68,
       "caveats": [
-       "假突破：收盘价跌回突破K线最低点下方，趋势延续失败"
+       "价K已出现，13确认未完成（小一/小二进度 11/3，无时间限制）"
       ]
      }
     ],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError",
-     "交叉核价源 coingecko 不可用: HttpError"
-    ]
-   },
-   {
-    "symbol": "BLUR",
-    "price": 0.00403,
-    "price_source": "binance",
-    "price_time": 1796023244.197,
-    "total_score": 1.2,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 92.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [
-     {
-      "model": "breakout",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "failed",
-      "score": 40,
-      "caveats": [
-       "假突破：收盘价跌回突破K线最低点下方，趋势延续失败"
-      ]
-     },
-     {
-      "model": "dark_horse",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "invalid",
-      "score": 40,
-      "caveats": [
-       "黑马陨落/主力放弃：出世最低点被收盘价跌破，原文规定无条件离场，不再跟踪"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError",
-     "交叉核价源 coingecko 不可用: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ETHUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ETHUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ETHUSDT&interval=M&limit=80&end=None -> HTTP 403",
+     "交叉核价源 coingecko 不可用: HttpError: CoinGecko price missing for ETH"
     ]
    },
    {
     "symbol": "OKB",
-    "price": 84.64,
+    "price": 84.43,
     "price_source": "okx",
-    "price_time": 1796023213.235,
+    "price_time": 1796024559.065,
     "total_score": 0.0,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 100.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 1769457873,
+    "ath_distance_pct": -63.16337,
     "signals": [],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "kraken/1D K线拉取失败: HttpError",
-     "kucoin/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "kraken/1W K线拉取失败: HttpError",
-     "kucoin/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError",
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=OKBUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "kraken/1D K线拉取失败: HttpError: Kraken error: EQuery:Unknown asset pair",
+     "kucoin/1D K线拉取失败: HttpError: KuCoin error 400100: Unsupported trading pair.",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=OKBUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "kraken/1W K线拉取失败: HttpError: Kraken error: EQuery:Unknown asset pair",
+     "kucoin/1W K线拉取失败: HttpError: KuCoin error 400100: Unsupported trading pair.",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=OKBUSDT&interval=M&limit=80&end=None -> HTTP 403",
      "日线数据为空：该标的本次无法跑模型"
     ]
    },
    {
     "symbol": "GRVT",
-    "price": 0.0908,
+    "price": 0.0899,
     "price_source": "kucoin",
-    "price_time": 1796023219.11,
+    "price_time": 1796024574.408,
     "total_score": 0.0,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
@@ -2787,40 +2933,39 @@
     ],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "kraken/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "kraken/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError",
-     "交叉核价源 coingecko 不可用: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=GRVTUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "kraken/1D K线拉取失败: HttpError: Kraken error: EQuery:Unknown asset pair",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=GRVTUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "kraken/1W K线拉取失败: HttpError: Kraken error: EQuery:Unknown asset pair",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=GRVTUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
     "symbol": "MON",
-    "price": 0.00928,
+    "price": 0.00919,
     "price_source": "kucoin",
-    "price_time": 1796023235.016,
+    "price_time": 1796024595.179,
     "total_score": 0.0,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 100.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 237713688,
+    "ath_distance_pct": -81.16734,
     "signals": [],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "kraken/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "kraken/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=MONUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "kraken/1D K线拉取失败: HttpError: Kraken error: EQuery:Unknown asset pair",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=MONUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "kraken/1W K线拉取失败: HttpError: Kraken error: EQuery:Unknown asset pair",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=MONUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
     "symbol": "CT",
-    "price": 0.1306,
+    "price": 0.1303,
     "price_source": "kucoin",
-    "price_time": 1796023236.976,
+    "price_time": 1796024599.276,
     "total_score": 0.0,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
@@ -2830,42 +2975,42 @@
     "signals": [],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "kraken/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "kraken/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError"
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=CTUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "kraken/1D K线拉取失败: HttpError: Kraken error: EQuery:Unknown asset pair",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=CTUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "kraken/1W K线拉取失败: HttpError: Kraken error: EQuery:Unknown asset pair",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=CTUSDT&interval=M&limit=80&end=None -> HTTP 403"
     ]
    },
    {
     "symbol": "CORE",
-    "price": 0.007787,
+    "price": 0.007783,
     "price_source": "okx",
-    "price_time": 1796023244.568,
+    "price_time": 1796024612.362,
     "total_score": 0.0,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 100.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 12174653,
+    "ath_distance_pct": -99.87354,
     "signals": [],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "kraken/1D K线拉取失败: HttpError",
-     "kucoin/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "kraken/1W K线拉取失败: HttpError",
-     "kucoin/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError",
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=COREUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "kraken/1D K线拉取失败: HttpError: Kraken error: EQuery:Unknown asset pair",
+     "kucoin/1D K线拉取失败: HttpError: KuCoin error 400100: Unsupported trading pair.",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=COREUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "kraken/1W K线拉取失败: HttpError: Kraken error: EQuery:Unknown asset pair",
+     "kucoin/1W K线拉取失败: HttpError: KuCoin error 400100: Unsupported trading pair.",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=COREUSDT&interval=M&limit=80&end=None -> HTTP 403",
      "日线数据为空：该标的本次无法跑模型"
     ]
    },
    {
     "symbol": "ARG",
-    "price": 0.0972,
+    "price": 0.09831,
     "price_source": "okx",
-    "price_time": 1796023248.565,
+    "price_time": 1796024615.369,
     "total_score": 0.0,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
@@ -2875,13 +3020,13 @@
     "signals": [],
     "trade_plan": null,
     "data_warnings": [
-     "okx/1D K线拉取失败: HttpError",
-     "kraken/1D K线拉取失败: HttpError",
-     "kucoin/1D K线拉取失败: HttpError",
-     "okx/1W K线拉取失败: HttpError",
-     "kraken/1W K线拉取失败: HttpError",
-     "kucoin/1W K线拉取失败: HttpError",
-     "okx/1M K线拉取失败: HttpError",
+     "okx/1D K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ARGUSDT&interval=D&limit=360&end=None -> HTTP 403",
+     "kraken/1D K线拉取失败: HttpError: Kraken error: EQuery:Unknown asset pair",
+     "kucoin/1D K线拉取失败: HttpError: KuCoin error 400100: Unsupported trading pair.",
+     "okx/1W K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ARGUSDT&interval=W&limit=130&end=None -> HTTP 403",
+     "kraken/1W K线拉取失败: HttpError: Kraken error: EQuery:Unknown asset pair",
+     "kucoin/1W K线拉取失败: HttpError: KuCoin error 400100: Unsupported trading pair.",
+     "okx/1M K线拉取失败: HttpError: GET https://api.bybit.com/v5/market/kline?category=spot&symbol=ARGUSDT&interval=M&limit=80&end=None -> HTTP 403",
      "日线数据为空：该标的本次无法跑模型"
     ]
    }
@@ -2889,17 +3034,17 @@
  },
  "latest_run": {
   "date": "2026-11-30",
-  "count": 12,
-  "status": "partial",
-  "detail": "crypto: failure; email: true",
+  "count": 18,
+  "status": "success",
+  "detail": "crypto: success; email: true",
   "source": "GitHub Actions"
  },
  "runs": [
   {
    "date": "2026-11-30",
-   "count": 12,
-   "status": "partial",
-   "detail": "crypto: failure; email: true",
+   "count": 18,
+   "status": "success",
+   "detail": "crypto: success; email: true",
    "source": "GitHub Actions"
   }
  ]
