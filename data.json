@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T03:55:35+00:00",
+ "generated_at": "2026-12-02T04:20:35+00:00",
  "stats": {
   "symbols_total": 864,
   "plans_total": 51,
@@ -24874,16 +24874,16 @@
  "latest_run": {
   "date": "2026-12-02",
   "count": 112,
-  "status": "success",
-  "detail": "crypto: success; email: true",
+  "status": "partial",
+  "detail": "crypto: failure; email: true",
   "source": "GitHub Actions"
  },
  "runs": [
   {
    "date": "2026-12-02",
    "count": 112,
-   "status": "success",
-   "detail": "crypto: success; email: true",
+   "status": "partial",
+   "detail": "crypto: failure; email: true",
    "source": "GitHub Actions"
   },
   {
