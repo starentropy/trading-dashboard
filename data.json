@@ -1,115 +1,111 @@
 {
- "generated_at": "2026-12-01T17:33:35+00:00",
+ "generated_at": "2026-12-02T00:41:05+00:00",
  "stats": {
-  "symbols_total": 104,
-  "plans_total": 5,
-  "confirmed_total": 12
+  "symbols_total": 100,
+  "plans_total": 2,
+  "confirmed_total": 11
  },
  "crypto": {
-  "generated_at": "2026-12-01T17:33:30.091113+00:00",
+  "generated_at": "2026-12-02T00:41:00.015782+00:00",
   "symbols": [
-   "DEXE",
    "EVAA",
    "PIEVERSE",
-   "BLESS",
-   "TKO",
-   "LTC",
-   "PONS",
-   "BASED",
-   "FIGHT",
+   "PUMP",
    "PORTAL",
-   "SOFID",
+   "BLUAI",
    "ELSA",
+   "SOL",
    "DOGE",
    "ANTB",
-   "LIT",
    "OKB",
+   "LIT",
+   "MARSCOIN",
    "SUI",
-   "JST",
    "ADA",
-   "牛来",
-   "ANTX",
-   "ARB",
-   "SOL",
+   "JST",
+   "LTC",
    "LINK",
-   "HYPE",
-   "RE",
-   "TAO",
-   "LIGHT",
-   "FOLKS",
-   "NES",
-   "LISTA",
+   "ANTX",
+   "牛来",
+   "ARB",
+   "SYRUP",
+   "PONS",
+   "USELESS",
    "OP",
-   "CHIP",
-   "2Z",
-   "SHAZB",
+   "TAO",
+   "RE",
+   "HYPE",
+   "LUNC",
+   "ARIA",
+   "LISTA",
+   "QTUM",
    "EUL",
    "BCH",
-   "MARSCOIN",
    "WLD",
    "FIL",
-   "SYRUP",
+   "ENSO",
+   "DOT",
+   "FIGHT",
    "SWARM",
-   "TEL",
+   "OPG",
    "KNTQ",
-   "PI",
-   "ARIA",
-   "TRUMP",
+   "MHA",
+   "CASHCAT",
+   "SHAZB",
+   "BTC",
    "U",
    "XRP",
    "NEAR",
    "PEPE",
    "TRX",
    "WLFI",
-   "UNI",
-   "MANTRA",
-   "QNT",
    "BNB",
-   "PUMP",
-   "ADI",
-   "ZEC",
-   "KCS",
+   "UNI",
+   "QNT",
    "XMR",
+   "DATA",
+   "KCS",
+   "ADI",
    "NIL",
    "AAPLX",
+   "MANTRA",
    "GRAM",
-   "BDX",
-   "DATA",
    "INFI",
-   "INIT",
-   "ENA",
-   "TEA",
-   "REZ",
-   "ETH",
-   "SHIB",
+   "PI",
    "MON",
-   "LUNC",
-   "PROM",
-   "USELESS",
+   "ENA",
+   "INIT",
+   "SHIB",
    "IDOL",
-   "DOT",
-   "ENSO",
-   "BTC",
-   "JCT",
+   "PROM",
+   "TEA",
    "XLM",
-   "SKYAI",
+   "JCT",
+   "DEBIT",
    "PLUME",
-   "AKE",
+   "ELIZAOS",
+   "MUBARAK",
+   "ETH",
    "ON",
+   "STRK",
    "STAY",
    "MCAT",
-   "RESOLV",
-   "ELIZAOS",
-   "KITE",
-   "MYRO",
+   "ZEC",
+   "ICNT",
+   "CORE",
+   "BERA",
+   "PYBOBO",
    "VANA",
    "RWUSD",
+   "AT",
+   "BDX",
    "VERITY",
    "AGT",
-   "YOM",
+   "GOOGLX",
+   "ZEUS",
    "SKDDB",
    "UVXYB",
-   "PYBOBO",
+   "TRUMP",
    "GAIB",
    "ACE"
   ],
@@ -136,23 +132,23 @@
    "verdict_detail": "0 个守住、2 个跌破/放弃（不足 5 个），原文只定义强势/弱势两端 → 介于两者之间",
    "items": [
     {
-     "symbol": "DEXE",
+     "symbol": "PI",
      "status": "invalid",
      "state": "broken",
      "state_zh": "跌破/放弃",
      "slot": "—",
      "trough_half": null,
-     "price": 1.187,
+     "price": 0.04784,
      "score": 40
     },
     {
-     "symbol": "U",
+     "symbol": "BERA",
      "status": "invalid",
      "state": "broken",
      "state_zh": "跌破/放弃",
      "slot": "—",
      "trough_half": null,
-     "price": 0.9999,
+     "price": 0.079,
      "score": 40
     }
    ],
@@ -162,160 +158,31 @@
   },
   "paper_portfolio": {
    "stats": {
-    "open_count": 5,
+    "open_count": 0,
     "closed_count": 0,
     "wins": 0,
     "losses": 0,
     "timeouts": 0,
     "win_rate_pct": 0.0,
     "total_pnl_usd": 0,
-    "floating_pnl_usd": -1.25,
-    "note": "模拟盘（非真实成交）；确认信号按发现时现价建仓；已平仓单计胜负，超时不计。"
+    "floating_pnl_usd": 0,
+    "note": "模拟盘（非真实成交）；确认信号且现价在买区上沿以内才建仓（不追高）；已平仓单计胜负，超时不计。"
    },
-   "open_positions": [
-    {
-     "symbol": "EVAA",
-     "model": "price_k",
-     "signal_status": "confirmed_13",
-     "status": "open",
-     "entry_price": 15.6144,
-     "entry_ts_ms": 1796146410091,
-     "position_size_usd": 100.0,
-     "qty": 6.40434471,
-     "stop_loss": 1.284115,
-     "take_profit": 19.0546,
-     "last_price": 15.6144,
-     "pnl_usd": null,
-     "pnl_pct": null
-    },
-    {
-     "symbol": "PIEVERSE",
-     "model": "price_k",
-     "signal_status": "confirmed_13",
-     "status": "open",
-     "entry_price": 3.1021,
-     "entry_ts_ms": 1796146410091,
-     "position_size_usd": 100.0,
-     "qty": 32.23622707,
-     "stop_loss": 1.35375,
-     "take_profit": 5.3455,
-     "last_price": 3.1021,
-     "pnl_usd": null,
-     "pnl_pct": null
-    },
-    {
-     "symbol": "DEXE",
-     "model": "multi_timeframe_confluence",
-     "signal_status": "confirmed",
-     "status": "open",
-     "entry_price": 1.187,
-     "entry_ts_ms": 1796146410091,
-     "position_size_usd": 100.0,
-     "qty": 84.24599832,
-     "stop_loss": 1.6397,
-     "take_profit": 33.0,
-     "last_price": 1.187,
-     "pnl_usd": null,
-     "pnl_pct": null
-    },
-    {
-     "symbol": "TKO",
-     "model": "one_plus_three",
-     "signal_status": "confirmed",
-     "status": "open",
-     "entry_price": 0.0375,
-     "entry_ts_ms": 1796146410091,
-     "position_size_usd": 100.0,
-     "qty": 2666.66666667,
-     "stop_loss": 0.034295,
-     "take_profit": 0.0692,
-     "last_price": 0.0375,
-     "pnl_usd": null,
-     "pnl_pct": null
-    },
-    {
-     "symbol": "BLESS",
-     "model": "strong_gets_stronger",
-     "signal_status": "confirmed",
-     "status": "open",
-     "entry_price": 0.01562,
-     "entry_ts_ms": 1796146410091,
-     "position_size_usd": 100.0,
-     "qty": 6402.04865557,
-     "stop_loss": 0.012674999999999999,
-     "take_profit": 0.02069,
-     "last_price": 0.01562,
-     "pnl_usd": null,
-     "pnl_pct": null
-    }
-   ],
+   "open_positions": [],
    "closed_recent": []
   },
   "assets": [
    {
-    "symbol": "DEXE",
-    "price": 1.187,
-    "price_source": "binance",
-    "price_time": 1796146381.442,
-    "total_score": 66.7,
-    "technical_score": 99.5,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 41789835,
-    "ath_distance_pct": -97.57685,
-    "signals": [
-     {
-      "model": "multi_timeframe_confluence",
-      "timeframe": "1M",
-      "direction": "up",
-      "status": "confirmed",
-      "score": 95,
-      "caveats": []
-     },
-     {
-      "model": "one_plus_three",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 45,
-      "caveats": [
-       "计数进行中（1/3），9天窗口还剩 7 天；小一已确立"
-      ]
-     },
-     {
-      "model": "dark_horse",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "invalid",
-      "score": 40,
-      "caveats": [
-       "黑马陨落/主力放弃：出世最低点被收盘价跌破，原文规定无条件离场，不再跟踪"
-      ]
-     }
-    ],
-    "trade_plan": {
-     "side": "long",
-     "entry_low": 1.726,
-     "entry_high": 2.614,
-     "take_profit": 33.0,
-     "stop_loss": 1.6397,
-     "expected_return_pct": 1162.43,
-     "risk_pct": 37.27,
-     "reward_risk_ratio": 31.2
-    },
-    "data_warnings": []
-   },
-   {
     "symbol": "EVAA",
-    "price": 15.6144,
+    "price": 14.4061,
     "price_source": "kucoin",
-    "price_time": 1796146223.435,
-    "total_score": 63.2,
+    "price_time": 1796171931.944,
+    "total_score": 65.9,
     "technical_score": 98.0,
     "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "risk_score": 20.0,
+    "market_cap_usd": 94409427,
+    "ath_distance_pct": -23.67745,
     "signals": [
      {
       "model": "price_k",
@@ -358,21 +225,19 @@
      "risk_pct": 55.13,
      "reward_risk_ratio": 10.3
     },
-    "data_warnings": [
-     "kucoin/coingecko 价格偏差 2.01%（kucoin 15.6144 / coingecko 15.3），该价格未通过交叉验证"
-    ]
+    "data_warnings": []
    },
    {
     "symbol": "PIEVERSE",
-    "price": 3.1021,
+    "price": 2.8317,
     "price_source": "kucoin",
-    "price_time": 1796146323.273,
+    "price_time": 1796171944.629,
     "total_score": 62.6,
     "technical_score": 92.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 778859218,
+    "ath_distance_pct": -46.77818,
     "signals": [
      {
       "model": "price_k",
@@ -398,203 +263,16 @@
     "data_warnings": []
    },
    {
-    "symbol": "BLESS",
-    "price": 0.01562,
-    "price_source": "kucoin",
-    "price_time": 1796146389.04,
-    "total_score": 57.1,
-    "technical_score": 82.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 28604783,
-    "ath_distance_pct": -92.8793,
-    "signals": [
-     {
-      "model": "strong_gets_stronger",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "confirmed",
-      "score": 82,
-      "caveats": []
-     }
-    ],
-    "trade_plan": {
-     "side": "long",
-     "entry_low": 0.0159598,
-     "entry_high": 0.016120199999999998,
-     "take_profit": 0.02069,
-     "stop_loss": 0.012674999999999999,
-     "expected_return_pct": 28.35,
-     "risk_pct": 21.37,
-     "reward_risk_ratio": 1.3
-    },
-    "data_warnings": []
-   },
-   {
-    "symbol": "TKO",
-    "price": 0.0375,
-    "price_source": "binance",
-    "price_time": 1796146389.205,
-    "total_score": 55.5,
-    "technical_score": 84.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [
-     {
-      "model": "one_plus_three",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "confirmed",
-      "score": 78,
-      "caveats": []
-     },
-     {
-      "model": "dark_horse",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 60,
-      "caveats": [
-       "黑马出世候选（差条件：④成交量温和放量（每步≤1.5倍）、⑤最高价依次抬高）——原文：一条不符合就不做"
-      ]
-     }
-    ],
-    "trade_plan": {
-     "side": "long",
-     "entry_low": 0.0361,
-     "entry_high": 0.0375,
-     "take_profit": 0.0692,
-     "stop_loss": 0.034295,
-     "expected_return_pct": 84.53,
-     "risk_pct": 8.55,
-     "reward_risk_ratio": 9.9
-    },
-    "data_warnings": [
-     "价格仅有 1 个来源，未达到 2 源交叉验证要求；失败/跳过: coingecko(HttpError)"
-    ]
-   },
-   {
-    "symbol": "LTC",
-    "price": 43.3,
+    "symbol": "PUMP",
+    "price": 0.00288,
     "price_source": "okx",
-    "price_time": 1796146362.459,
-    "total_score": 16.3,
-    "technical_score": 7.8,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [
-     {
-      "model": "one_plus_three",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "confirmed_weak",
-      "score": 78,
-      "caveats": [
-       "大一缩在前阴肚子里：123虽出但进攻意愿不强，原文规定尽量不碰——降级为候选观察"
-      ]
-     },
-     {
-      "model": "dark_horse",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 60,
-      "caveats": [
-       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
-      ]
-     },
-     {
-      "model": "breakout",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 50,
-      "caveats": [
-       "阴线突破：收盘价突破前高但K线收阴，进攻性弱（原文未限定突破K阴阳，仅作提示）",
-       "突破已出现，新大一计数 1/3，尚未确认趋势延续"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "PONS",
-    "price": 0.1164,
-    "price_source": "okx",
-    "price_time": 1796146371.424,
-    "total_score": 16.3,
-    "technical_score": 7.8,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 77879840,
-    "ath_distance_pct": -87.98011,
-    "signals": [
-     {
-      "model": "one_plus_three",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "confirmed_weak",
-      "score": 78,
-      "caveats": [
-       "大一缩在前阴肚子里：123虽出但进攻意愿不强，原文规定尽量不碰——降级为候选观察"
-      ]
-     },
-     {
-      "model": "dark_horse",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 60,
-      "caveats": [
-       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "BASED",
-    "price": 0.04442,
-    "price_source": "okx",
-    "price_time": 1796146390.08,
-    "total_score": 16.3,
-    "technical_score": 7.8,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 10462335,
-    "ath_distance_pct": -86.15827,
-    "signals": [
-     {
-      "model": "one_plus_three",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "confirmed_weak",
-      "score": 78,
-      "caveats": [
-       "大一缩在前阴肚子里：123虽出但进攻意愿不强，原文规定尽量不碰——降级为候选观察"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "FIGHT",
-    "price": 0.017152,
-    "price_source": "kucoin",
-    "price_time": 1796146346.623,
+    "price_time": 1796171960.876,
     "total_score": 15.7,
     "technical_score": 6.8,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": 35120590,
-    "ath_distance_pct": -45.05021,
+    "market_cap_usd": 1011834993,
+    "ath_distance_pct": -67.35386,
     "signals": [
      {
       "model": "price_k",
@@ -613,17 +291,7 @@
       "status": "candidate",
       "score": 60,
       "caveats": [
-       "黑马出世候选（差条件：①三根阳线、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
-      ]
-     },
-     {
-      "model": "breakout",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 50,
-      "caveats": [
-       "突破已出现，新大一计数 1/3，尚未确认趋势延续"
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
       ]
      }
     ],
@@ -632,15 +300,15 @@
    },
    {
     "symbol": "PORTAL",
-    "price": 0.0131,
+    "price": 0.01322,
     "price_source": "binance",
-    "price_time": 1796146353.476,
+    "price_time": 1796171964.031,
     "total_score": 15.7,
     "technical_score": 6.8,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": 11711384,
-    "ath_distance_pct": -99.60894,
+    "market_cap_usd": 11744555,
+    "ath_distance_pct": -99.60761,
     "signals": [
      {
       "model": "price_k",
@@ -667,17 +335,25 @@
     "data_warnings": []
    },
    {
-    "symbol": "SOFID",
-    "price": 1.0007,
-    "price_source": "kraken",
-    "price_time": 1796146364.647,
+    "symbol": "BLUAI",
+    "price": 0.007189,
+    "price_source": "kucoin",
+    "price_time": 1796172002.146,
     "total_score": 15.7,
     "technical_score": 6.8,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 8776883,
+    "ath_distance_pct": -80.73754,
     "signals": [
+     {
+      "model": "price_k",
+      "timeframe": "1D",
+      "direction": "down",
+      "status": "confirmed_13",
+      "score": 92,
+      "caveats": []
+     },
      {
       "model": "price_k",
       "timeframe": "1D",
@@ -689,13 +365,23 @@
       ]
      },
      {
-      "model": "breakout",
+      "model": "dark_horse",
       "timeframe": "1D",
       "direction": "up",
-      "status": "failed",
-      "score": 40,
+      "status": "candidate",
+      "score": 60,
       "caveats": [
-       "假突破：收盘价跌回突破K线最低点下方，趋势延续失败"
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     },
+     {
+      "model": "one_plus_three",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 45,
+      "caveats": [
+       "计数进行中（5/3），9天窗口还剩 0 天；小一/小二已确立，差小三创新高"
       ]
      }
     ],
@@ -704,15 +390,41 @@
    },
    {
     "symbol": "ELSA",
-    "price": 0.10226,
+    "price": 0.10158,
     "price_source": "kucoin",
-    "price_time": 1796146301.335,
+    "price_time": 1796171932.455,
     "total_score": 15.3,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": 31282414,
-    "ath_distance_pct": -74.523,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "SOL",
+    "price": 72.41,
+    "price_source": "okx",
+    "price_time": 1796171800.774,
+    "total_score": 15.3,
+    "technical_score": 6.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 42882958665,
+    "ath_distance_pct": -75.32841,
     "signals": [
      {
       "model": "dark_horse",
@@ -730,15 +442,15 @@
    },
    {
     "symbol": "DOGE",
-    "price": 0.05914,
+    "price": 0.05869,
     "price_source": "okx",
-    "price_time": 1796146301.67,
+    "price_time": 1796171940.058,
     "total_score": 15.3,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 9204835671,
+    "ath_distance_pct": -91.98502,
     "signals": [
      {
       "model": "dark_horse",
@@ -766,35 +478,9 @@
    },
    {
     "symbol": "ANTB",
-    "price": 111.22,
+    "price": 108.97,
     "price_source": "binance",
-    "price_time": 1796146318.784,
-    "total_score": 15.3,
-    "technical_score": 6.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 15083167,
-    "ath_distance_pct": -0.22673,
-    "signals": [
-     {
-      "model": "dark_horse",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 60,
-      "caveats": [
-       "黑马出世候选（差条件：④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "LIT",
-    "price": 2.9583,
-    "price_source": "okx",
-    "price_time": 1796146327.374,
+    "price_time": 1796171943.546,
     "total_score": 15.3,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
@@ -809,7 +495,7 @@
       "status": "candidate",
       "score": 60,
       "caveats": [
-       "黑马出世候选（差条件：④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
       ]
      }
     ],
@@ -818,9 +504,61 @@
    },
    {
     "symbol": "OKB",
-    "price": 87.18,
+    "price": 86.74,
     "price_source": "okx",
-    "price_time": 1796146328.464,
+    "price_time": 1796171952.068,
+    "total_score": 15.3,
+    "technical_score": 6.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 1825080939,
+    "ath_distance_pct": -62.0054,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "LIT",
+    "price": 2.8777,
+    "price_source": "okx",
+    "price_time": 1796171953.772,
+    "total_score": 15.3,
+    "technical_score": 6.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 717253091,
+    "ath_distance_pct": -63.49765,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "MARSCOIN",
+    "price": 0.0339,
+    "price_source": "binance",
+    "price_time": 1796171953.412,
     "total_score": 15.3,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
@@ -835,7 +573,17 @@
       "status": "candidate",
       "score": 60,
       "caveats": [
-       "黑马出世候选（差条件：①三根阳线、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     },
+     {
+      "model": "one_plus_three",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 45,
+      "caveats": [
+       "计数进行中（2/3），9天窗口还剩 2 天；小一/小二已确立，差小三创新高"
       ]
      }
     ],
@@ -844,15 +592,15 @@
    },
    {
     "symbol": "SUI",
-    "price": 0.6816,
+    "price": 0.6665,
     "price_source": "okx",
-    "price_time": 1796146341.466,
+    "price_time": 1796171956.661,
     "total_score": 15.3,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 2769531694,
+    "ath_distance_pct": -87.54696,
     "signals": [
      {
       "model": "dark_horse",
@@ -879,16 +627,42 @@
     "data_warnings": []
    },
    {
-    "symbol": "JST",
-    "price": 0.15766,
-    "price_source": "binance",
-    "price_time": 1796146345.129,
+    "symbol": "ADA",
+    "price": 0.1478,
+    "price_source": "okx",
+    "price_time": 1796171961.072,
     "total_score": 15.3,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 5554113809,
+    "ath_distance_pct": -95.21365,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "JST",
+    "price": 0.15681,
+    "price_source": "binance",
+    "price_time": 1796171964.847,
+    "total_score": 15.3,
+    "technical_score": 6.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 1251878714,
+    "ath_distance_pct": -19.20839,
     "signals": [
      {
       "model": "dark_horse",
@@ -907,7 +681,7 @@
       "status": "candidate",
       "score": 50,
       "caveats": [
-       "突破已出现，新大一计数 1/3，尚未确认趋势延续"
+       "突破已出现，新大一计数 2/3，尚未确认趋势延续"
       ]
      }
     ],
@@ -915,10 +689,82 @@
     "data_warnings": []
    },
    {
-    "symbol": "ADA",
-    "price": 0.1503,
+    "symbol": "LTC",
+    "price": 42.99,
     "price_source": "okx",
-    "price_time": 1796146355.076,
+    "price_time": 1796171967.274,
+    "total_score": 15.3,
+    "technical_score": 6.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 3343964904,
+    "ath_distance_pct": -89.53562,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     },
+     {
+      "model": "one_plus_three",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "confirmed_weak",
+      "score": 55,
+      "caveats": [
+       "大一缩在前阴肚子里：123虽出但进攻意愿不强，原文规定尽量不碰——降级为候选观察"
+      ]
+     },
+     {
+      "model": "breakout",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "failed",
+      "score": 40,
+      "caveats": [
+       "假突破：收盘价跌回突破K线最低点下方，趋势延续失败"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "LINK",
+    "price": 8.896,
+    "price_source": "okx",
+    "price_time": 1796171971.377,
+    "total_score": 15.3,
+    "technical_score": 6.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 6819840238,
+    "ath_distance_pct": -83.12348,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "ANTX",
+    "price": 109.05,
+    "price_source": "kucoin",
+    "price_time": 1796171974.551,
     "total_score": 15.3,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
@@ -942,15 +788,15 @@
    },
    {
     "symbol": "牛来",
-    "price": 0.04752,
+    "price": 0.04695,
     "price_source": "binance",
-    "price_time": 1796146362.523,
+    "price_time": 1796171970.026,
     "total_score": 15.3,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": 47426434,
-    "ath_distance_pct": -70.80516,
+    "market_cap_usd": 46902594,
+    "ath_distance_pct": -71.12737,
     "signals": [
      {
       "model": "dark_horse",
@@ -977,42 +823,16 @@
     "data_warnings": []
    },
    {
-    "symbol": "ANTX",
-    "price": 111.35,
-    "price_source": "kucoin",
-    "price_time": 1796146372.458,
-    "total_score": 15.3,
-    "technical_score": 6.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 25507378,
-    "ath_distance_pct": -0.29646,
-    "signals": [
-     {
-      "model": "dark_horse",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 60,
-      "caveats": [
-       "黑马出世候选（差条件：④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
     "symbol": "ARB",
-    "price": 0.1179,
+    "price": 0.11624,
     "price_source": "okx",
-    "price_time": 1796146371.372,
+    "price_time": 1796171973.571,
     "total_score": 15.3,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 812619927,
+    "ath_distance_pct": -95.1417,
     "signals": [
      {
       "model": "dark_horse",
@@ -1029,94 +849,16 @@
     "data_warnings": []
    },
    {
-    "symbol": "SOL",
-    "price": 73.28,
-    "price_source": "okx",
-    "price_time": 1796146229.665,
+    "symbol": "SYRUP",
+    "price": 0.0746,
+    "price_source": "binance",
+    "price_time": 1796171978.103,
     "total_score": 15.3,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [
-     {
-      "model": "dark_horse",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 60,
-      "caveats": [
-       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "LINK",
-    "price": 9.138,
-    "price_source": "okx",
-    "price_time": 1796146372.979,
-    "total_score": 15.3,
-    "technical_score": 6.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [
-     {
-      "model": "dark_horse",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 60,
-      "caveats": [
-       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "HYPE",
-    "price": 68.68,
-    "price_source": "okx",
-    "price_time": 1796146229.471,
-    "total_score": 15.3,
-    "technical_score": 6.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [
-     {
-      "model": "dark_horse",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 60,
-      "caveats": [
-       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "RE",
-    "price": 0.21121,
-    "price_source": "okx",
-    "price_time": 1796146379.565,
-    "total_score": 15.3,
-    "technical_score": 6.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 33745994,
-    "ath_distance_pct": -80.39977,
+    "market_cap_usd": 87046054,
+    "ath_distance_pct": -88.58407,
     "signals": [
      {
       "model": "dark_horse",
@@ -1135,7 +877,113 @@
       "status": "candidate",
       "score": 45,
       "caveats": [
-       "计数进行中（1/3），9天窗口还剩 7 天；小一已确立"
+       "计数进行中（2/3），9天窗口还剩 6 天；小一/小二已确立，差小三创新高"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "PONS",
+    "price": 0.11485,
+    "price_source": "okx",
+    "price_time": 1796171981.068,
+    "total_score": 15.3,
+    "technical_score": 6.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 77041317,
+    "ath_distance_pct": -88.11282,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     },
+     {
+      "model": "one_plus_three",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "confirmed_weak",
+      "score": 55,
+      "caveats": [
+       "大一缩在前阴肚子里：123虽出但进攻意愿不强，原文规定尽量不碰——降级为候选观察"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "USELESS",
+    "price": 0.0917,
+    "price_source": "kucoin",
+    "price_time": 1796171983.802,
+    "total_score": 15.3,
+    "technical_score": 6.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 91682037,
+    "ath_distance_pct": -78.90258,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "OP",
+    "price": 0.07223,
+    "price_source": "okx",
+    "price_time": 1796171985.062,
+    "total_score": 15.3,
+    "technical_score": 6.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 164990027,
+    "ath_distance_pct": -98.51323,
+    "signals": [
+     {
+      "model": "price_k",
+      "timeframe": "1D",
+      "direction": "down",
+      "status": "confirmed_13",
+      "score": 92,
+      "caveats": []
+     },
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     },
+     {
+      "model": "one_plus_three",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 45,
+      "caveats": [
+       "计数进行中（1/3），9天窗口还剩 0 天；小一已确立"
       ]
      }
     ],
@@ -1144,15 +992,15 @@
    },
    {
     "symbol": "TAO",
-    "price": 185.94,
+    "price": 181.38,
     "price_source": "okx",
-    "price_time": 1796146385.462,
+    "price_time": 1796171988.565,
     "total_score": 15.3,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 2122659124,
+    "ath_distance_pct": -76.12049,
     "signals": [
      {
       "model": "dark_horse",
@@ -1179,62 +1027,10 @@
     "data_warnings": []
    },
    {
-    "symbol": "LIGHT",
-    "price": 0.2725,
-    "price_source": "kucoin",
-    "price_time": 1796146391.969,
-    "total_score": 15.3,
-    "technical_score": 6.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 11808402,
-    "ath_distance_pct": -94.28713,
-    "signals": [
-     {
-      "model": "dark_horse",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 60,
-      "caveats": [
-       "黑马出世候选（差条件：①三根阳线、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "FOLKS",
-    "price": 2.7775,
-    "price_source": "kucoin",
-    "price_time": 1796146392.504,
-    "total_score": 15.3,
-    "technical_score": 6.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 50701790,
-    "ath_distance_pct": -94.33858,
-    "signals": [
-     {
-      "model": "dark_horse",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 60,
-      "caveats": [
-       "黑马出世候选（差条件：⑥最低价依次抬高）——原文：一条不符合就不做"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "NES",
-    "price": 0.3163,
+    "symbol": "RE",
+    "price": 0.20999,
     "price_source": "okx",
-    "price_time": 1796146392.062,
+    "price_time": 1796171988.072,
     "total_score": 15.3,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
@@ -1253,13 +1049,91 @@
       ]
      },
      {
-      "model": "breakout",
+      "model": "one_plus_three",
       "timeframe": "1D",
       "direction": "up",
-      "status": "failed",
-      "score": 40,
+      "status": "candidate",
+      "score": 45,
       "caveats": [
-       "假突破：收盘价跌回突破K线最低点下方，趋势延续失败"
+       "计数进行中（2/3），9天窗口还剩 6 天；小一/小二已确立，差小三创新高"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "HYPE",
+    "price": 67.748,
+    "price_source": "okx",
+    "price_time": 1796171801.565,
+    "total_score": 15.3,
+    "technical_score": 6.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 16082796142,
+    "ath_distance_pct": -30.91412,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "LUNC",
+    "price": 4.567e-05,
+    "price_source": "binance",
+    "price_time": 1796171985.944,
+    "total_score": 15.3,
+    "technical_score": 6.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 254341928,
+    "ath_distance_pct": -99.99996,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：②实体一根比一根大）——原文：一条不符合就不做"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "ARIA",
+    "price": 0.21409,
+    "price_source": "kucoin",
+    "price_time": 1796171998.146,
+    "total_score": 15.3,
+    "technical_score": 6.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 39297077,
+    "ath_distance_pct": -82.13009,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
       ]
      }
     ],
@@ -1268,15 +1142,15 @@
    },
    {
     "symbol": "LISTA",
-    "price": 0.0863,
+    "price": 0.0889,
     "price_source": "binance",
-    "price_time": 1796146391.849,
+    "price_time": 1796171991.304,
     "total_score": 15.3,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": 37361393,
-    "ath_distance_pct": -89.69254,
+    "market_cap_usd": 38023016,
+    "ath_distance_pct": -89.50971,
     "signals": [
      {
       "model": "dark_horse",
@@ -1303,150 +1177,42 @@
     "data_warnings": []
    },
    {
-    "symbol": "OP",
-    "price": 0.07351,
+    "symbol": "QTUM",
+    "price": 0.663,
     "price_source": "okx",
-    "price_time": 1796146392.368,
-    "total_score": 15.3,
-    "technical_score": 6.0,
+    "price_time": 1796171997.774,
+    "total_score": 14.8,
+    "technical_score": 5.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 70894069,
+    "ath_distance_pct": -99.33369,
     "signals": [
      {
-      "model": "price_k",
-      "timeframe": "1D",
-      "direction": "down",
-      "status": "confirmed_13",
-      "score": 92,
-      "caveats": []
-     },
-     {
-      "model": "dark_horse",
+      "model": "breakout",
       "timeframe": "1D",
       "direction": "up",
       "status": "candidate",
-      "score": 60,
+      "score": 50,
       "caveats": [
-       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
-      ]
-     },
-     {
-      "model": "one_plus_three",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 45,
-      "caveats": [
-       "计数进行中（1/3），9天窗口还剩 0 天；小一已确立"
+       "突破已出现，新大一计数 1/3，尚未确认趋势延续"
       ]
      }
     ],
     "trade_plan": null,
     "data_warnings": []
-   },
-   {
-    "symbol": "CHIP",
-    "price": 0.03138,
-    "price_source": "okx",
-    "price_time": 1796146396.672,
-    "total_score": 15.3,
-    "technical_score": 6.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 62378999,
-    "ath_distance_pct": -77.73363,
-    "signals": [
-     {
-      "model": "dark_horse",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 60,
-      "caveats": [
-       "黑马出世候选（差条件：①三根阳线、⑥最低价依次抬高）——原文：一条不符合就不做"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "2Z",
-    "price": 0.01683,
-    "price_source": "okx",
-    "price_time": 1796146399.966,
-    "total_score": 15.3,
-    "technical_score": 6.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 89914574,
-    "ath_distance_pct": -98.12489,
-    "signals": [
-     {
-      "model": "dark_horse",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 60,
-      "caveats": [
-       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
-      ]
-     },
-     {
-      "model": "one_plus_three",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 45,
-      "caveats": [
-       "计数进行中（1/3），9天窗口还剩 2 天；小一已确立"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "SHAZB",
-    "price": 26.05,
-    "price_source": "binance",
-    "price_time": 1796146391.668,
-    "total_score": 14.5,
-    "technical_score": 9.5,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [
-     {
-      "model": "one_plus_three",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "confirmed_weak",
-      "score": 95,
-      "caveats": [
-       "大一缩在前阴肚子里：123虽出但进攻意愿不强，原文规定尽量不碰——降级为候选观察"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": [
-     "价格仅有 1 个来源，未达到 2 源交叉验证要求；失败/跳过: coingecko(HttpError)"
-    ]
    },
    {
     "symbol": "EUL",
-    "price": 1.139,
+    "price": 1.124,
     "price_source": "binance",
-    "price_time": 1796146307.293,
+    "price_time": 1796171933.352,
     "total_score": 14.5,
     "technical_score": 4.5,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": 27304650,
-    "ath_distance_pct": -92.74232,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
     "signals": [
      {
       "model": "one_plus_three",
@@ -1455,7 +1221,7 @@
       "status": "candidate",
       "score": 45,
       "caveats": [
-       "计数进行中（1/3），9天窗口还剩 7 天；小一已确立"
+       "计数进行中（2/3），9天窗口还剩 6 天；小一/小二已确立，差小三创新高"
       ]
      }
     ],
@@ -1464,15 +1230,15 @@
    },
    {
     "symbol": "BCH",
-    "price": 215.02,
+    "price": 211.94,
     "price_source": "okx",
-    "price_time": 1796146333.071,
+    "price_time": 1796171956.278,
     "total_score": 14.5,
     "technical_score": 4.5,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 4258187265,
+    "ath_distance_pct": -94.41094,
     "signals": [
      {
       "model": "one_plus_three",
@@ -1489,42 +1255,16 @@
     "data_warnings": []
    },
    {
-    "symbol": "MARSCOIN",
-    "price": 0.035,
-    "price_source": "binance",
-    "price_time": 1796146341.412,
-    "total_score": 14.5,
-    "technical_score": 4.5,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 34676267,
-    "ath_distance_pct": -86.83734,
-    "signals": [
-     {
-      "model": "one_plus_three",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "candidate",
-      "score": 45,
-      "caveats": [
-       "计数进行中（1/3），9天窗口还剩 3 天；小一已确立"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
     "symbol": "WLD",
-    "price": 0.248,
+    "price": 0.2427,
     "price_source": "okx",
-    "price_time": 1796146367.468,
+    "price_time": 1796171972.27,
     "total_score": 14.5,
     "technical_score": 4.5,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 924482204,
+    "ath_distance_pct": -97.93532,
     "signals": [
      {
       "model": "one_plus_three",
@@ -1542,15 +1282,15 @@
    },
    {
     "symbol": "FIL",
-    "price": 0.5251,
+    "price": 0.5163,
     "price_source": "okx",
-    "price_time": 1796146375.472,
+    "price_time": 1796171978.067,
     "total_score": 14.5,
     "technical_score": 4.5,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 440637600,
+    "ath_distance_pct": -99.78227,
     "signals": [
      {
       "model": "one_plus_three",
@@ -1567,16 +1307,16 @@
     "data_warnings": []
    },
    {
-    "symbol": "SYRUP",
-    "price": 0.0789,
+    "symbol": "ENSO",
+    "price": 0.383,
     "price_source": "binance",
-    "price_time": 1796146379.175,
+    "price_time": 1796171985.095,
     "total_score": 14.5,
     "technical_score": 4.5,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": 92140330,
-    "ath_distance_pct": -87.91688,
+    "market_cap_usd": 7925258,
+    "ath_distance_pct": -91.6921,
     "signals": [
      {
       "model": "one_plus_three",
@@ -1593,16 +1333,42 @@
     "data_warnings": []
    },
    {
-    "symbol": "SWARM",
-    "price": 0.10884,
+    "symbol": "DOT",
+    "price": 0.6654,
+    "price_source": "okx",
+    "price_time": 1796171996.067,
+    "total_score": 14.5,
+    "technical_score": 4.5,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 1141103060,
+    "ath_distance_pct": -98.7896,
+    "signals": [
+     {
+      "model": "one_plus_three",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 45,
+      "caveats": [
+       "计数进行中（1/3），9天窗口还剩 7 天；小一已确立"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "FIGHT",
+    "price": 0.026068,
     "price_source": "kucoin",
-    "price_time": 1796146384.778,
+    "price_time": 1796171952.367,
     "total_score": 13.0,
     "technical_score": 6.8,
     "fundamental_score": 0.0,
     "risk_score": 38.0,
-    "market_cap_usd": 26389387,
-    "ath_distance_pct": -6.20229,
+    "market_cap_usd": 53648315,
+    "ath_distance_pct": -16.00255,
     "signals": [
      {
       "model": "price_k",
@@ -1611,7 +1377,7 @@
       "status": "price_k",
       "score": 68,
       "caveats": [
-       "价K已出现，13确认未开始"
+       "价K已出现，13确认未完成（小一/小二进度 1/3，无时间限制）"
       ]
      },
      {
@@ -1621,20 +1387,30 @@
       "status": "candidate",
       "score": 60,
       "caveats": [
-       "黑马出世候选（差条件：④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     },
+     {
+      "model": "breakout",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 50,
+      "caveats": [
+       "突破已出现，新大一计数 1/3，尚未确认趋势延续"
       ]
      }
     ],
     "trade_plan": null,
     "data_warnings": [
-     "kucoin/coingecko 价格偏差 75.75%（kucoin 0.10884 / coingecko 0.0263894），该价格未通过交叉验证"
+     "kucoin/coingecko 价格偏差 1.18%（kucoin 0.026068 / coingecko 0.0263752），该价格未通过交叉验证"
     ]
    },
    {
-    "symbol": "TEL",
-    "price": 0.0023,
+    "symbol": "SWARM",
+    "price": 0.10735,
     "price_source": "kucoin",
-    "price_time": 1796146390.759,
+    "price_time": 1796171988.122,
     "total_score": 13.0,
     "technical_score": 6.8,
     "fundamental_score": 0.0,
@@ -1649,7 +1425,8 @@
       "status": "price_k",
       "score": 68,
       "caveats": [
-       "价K已出现，13确认未完成（小一/小二进度 3/3，无时间限制）"
+       "价K已出现，13确认未完成（小一/小二进度 1/3，无时间限制）",
+       "目标位 0.1183 不高于买区上沿 0.1498：无上行空间（前高已被越过），按原文等回落不追，本信号不提供交易计划"
       ]
      },
      {
@@ -1669,8 +1446,66 @@
       "status": "candidate",
       "score": 50,
       "caveats": [
-       "阴线突破：收盘价突破前高但K线收阴，进攻性弱（原文未限定突破K阴阳，仅作提示）",
+       "突破已出现，新大一计数 1/3，尚未确认趋势延续"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": [
+     "kucoin/coingecko 价格偏差 75.42%（kucoin 0.10735 / coingecko 0.0263894），该价格未通过交叉验证"
+    ]
+   },
+   {
+    "symbol": "OPG",
+    "price": 0.1572,
+    "price_source": "binance",
+    "price_time": 1796171990.35,
+    "total_score": 13.0,
+    "technical_score": 6.8,
+    "fundamental_score": 0.0,
+    "risk_score": 38.0,
+    "market_cap_usd": 38957517,
+    "ath_distance_pct": -67.41455,
+    "signals": [
+     {
+      "model": "price_k",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "price_k",
+      "score": 68,
+      "caveats": [
+       "价K已出现，13确认未完成（小一/小二进度 9/3，无时间限制）",
+       "目标位 0.1620 不高于买区上沿 0.1641：无上行空间（前高已被越过），按原文等回落不追，本信号不提供交易计划"
+      ]
+     },
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 60,
+      "caveats": [
+       "黑马出世候选（差条件：②实体一根比一根大、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     },
+     {
+      "model": "breakout",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 50,
+      "caveats": [
        "突破已出现，新大一计数 3/3，尚未确认趋势延续"
+      ]
+     },
+     {
+      "model": "strong_gets_stronger",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "invalid",
+      "score": 40,
+      "caveats": [
+       "已跌破参（最后攻击阳线）最低点：上涨可能结束，不买"
       ]
      }
     ],
@@ -1681,15 +1516,15 @@
    },
    {
     "symbol": "KNTQ",
-    "price": 0.2726,
+    "price": 0.263,
     "price_source": "kucoin",
-    "price_time": 1796146348.056,
+    "price_time": 1796171957.847,
     "total_score": 12.6,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
     "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 98422955,
+    "ath_distance_pct": -56.10399,
     "signals": [
      {
       "model": "dark_horse",
@@ -1708,10 +1543,10 @@
     ]
    },
    {
-    "symbol": "PI",
-    "price": 0.04624,
-    "price_source": "okx",
-    "price_time": 1796146378.27,
+    "symbol": "MHA",
+    "price": 0.011819,
+    "price_source": "kucoin",
+    "price_time": 1796171998.271,
     "total_score": 12.6,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
@@ -1727,6 +1562,16 @@
       "score": 60,
       "caveats": [
        "黑马出世候选（差条件：④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+      ]
+     },
+     {
+      "model": "breakout",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "failed",
+      "score": 40,
+      "caveats": [
+       "假突破：收盘价跌回突破K线最低点下方，趋势延续失败"
       ]
      }
     ],
@@ -1736,16 +1581,16 @@
     ]
    },
    {
-    "symbol": "ARIA",
-    "price": 0.22854,
+    "symbol": "CASHCAT",
+    "price": 0.0532,
     "price_source": "kucoin",
-    "price_time": 1796146390.104,
+    "price_time": 1796171998.88,
     "total_score": 12.6,
     "technical_score": 6.0,
     "fundamental_score": 0.0,
     "risk_score": 38.0,
-    "market_cap_usd": 42612081,
-    "ath_distance_pct": -80.63748,
+    "market_cap_usd": 53009735,
+    "ath_distance_pct": -82.91971,
     "signals": [
      {
       "model": "dark_horse",
@@ -1754,41 +1599,69 @@
       "status": "candidate",
       "score": 60,
       "caveats": [
-       "黑马出世候选（差条件：④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
+       "黑马出世候选（差条件：①三根阳线、④成交量温和放量（每步≤1.5倍））——原文：一条不符合就不做"
       ]
      }
     ],
     "trade_plan": null,
     "data_warnings": [
-     "kucoin/coingecko 价格偏差 1.81%（kucoin 0.22854 / coingecko 0.232674），该价格未通过交叉验证"
+     "kucoin/coingecko 价格偏差 1.02%（kucoin 0.0532 / coingecko 0.053743），该价格未通过交叉验证"
     ]
    },
    {
-    "symbol": "TRUMP",
-    "price": 0.9211,
+    "symbol": "SHAZB",
+    "price": 25.56,
+    "price_source": "binance",
+    "price_time": 1796171990.612,
+    "total_score": 12.3,
+    "technical_score": 5.5,
+    "fundamental_score": 0.0,
+    "risk_score": 38.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [
+     {
+      "model": "one_plus_three",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "confirmed_weak",
+      "score": 55,
+      "caveats": [
+       "大一缩在前阴肚子里：123虽出但进攻意愿不强，原文规定尽量不碰——降级为候选观察"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": [
+     "价格仅有 1 个来源，未达到 2 源交叉验证要求；失败/跳过: coingecko(HttpError)"
+    ]
+   },
+   {
+    "symbol": "BTC",
+    "price": 59687.8,
     "price_source": "okx",
-    "price_time": 1796146292.869,
+    "price_time": 1796171800.269,
     "total_score": 12.0,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 1200498071161,
+    "ath_distance_pct": -52.67514,
     "signals": [],
     "trade_plan": null,
     "data_warnings": []
    },
    {
     "symbol": "U",
-    "price": 0.9999,
+    "price": 1.0,
     "price_source": "binance",
-    "price_time": 1796146278.467,
+    "price_time": 1796171922.128,
     "total_score": 12.0,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 1606540459,
+    "ath_distance_pct": -0.87089,
     "signals": [
      {
       "model": "breakout",
@@ -1799,16 +1672,6 @@
       "caveats": [
        "假突破：收盘价跌回突破K线最低点下方，趋势延续失败"
       ]
-     },
-     {
-      "model": "dark_horse",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "invalid",
-      "score": 40,
-      "caveats": [
-       "黑马陨落/主力放弃：出世最低点被收盘价跌破，原文规定无条件离场，不再跟踪"
-      ]
      }
     ],
     "trade_plan": null,
@@ -1816,45 +1679,45 @@
    },
    {
     "symbol": "XRP",
-    "price": 0.9544,
+    "price": 0.9479,
     "price_source": "okx",
-    "price_time": 1796146298.668,
+    "price_time": 1796171934.712,
     "total_score": 12.0,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 60138921093,
+    "ath_distance_pct": -74.0339,
     "signals": [],
     "trade_plan": null,
     "data_warnings": []
    },
    {
     "symbol": "NEAR",
-    "price": 3.286,
+    "price": 3.117,
     "price_source": "okx",
-    "price_time": 1796146304.832,
+    "price_time": 1796171937.167,
     "total_score": 12.0,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 4095170384,
+    "ath_distance_pct": -84.74234,
     "signals": [],
     "trade_plan": null,
     "data_warnings": []
    },
    {
     "symbol": "PEPE",
-    "price": 3.5517e-06,
+    "price": 3.4442e-06,
     "price_source": "okx",
-    "price_time": 1796146310.269,
+    "price_time": 1796171937.362,
     "total_score": 12.0,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 1450978129,
+    "ath_distance_pct": -87.69437,
     "signals": [
      {
       "model": "price_k",
@@ -1870,15 +1733,15 @@
    },
    {
     "symbol": "TRX",
-    "price": 0.2893,
+    "price": 0.28933,
     "price_source": "okx",
-    "price_time": 1796146312.467,
+    "price_time": 1796171940.471,
     "total_score": 12.0,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 27471225647,
+    "ath_distance_pct": -32.99974,
     "signals": [
      {
       "model": "price_k",
@@ -1887,7 +1750,7 @@
       "status": "price_k",
       "score": 68,
       "caveats": [
-       "价K已出现，13确认未完成（小一/小二进度 1/3，无时间限制）"
+       "价K已出现，13确认未完成（小一/小二进度 2/3，无时间限制）"
       ]
      }
     ],
@@ -1896,15 +1759,15 @@
    },
    {
     "symbol": "WLFI",
-    "price": 0.01509,
+    "price": 0.0145,
     "price_source": "okx",
-    "price_time": 1796146314.84,
+    "price_time": 1796171942.075,
     "total_score": 12.0,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 387634139,
+    "ath_distance_pct": -95.61387,
     "signals": [
      {
       "model": "price_k",
@@ -1915,356 +1778,35 @@
       "caveats": []
      }
     ],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "UNI",
-    "price": 4.928,
-    "price_source": "okx",
-    "price_time": 1796146330.626,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [
-     {
-      "model": "price_k",
-      "timeframe": "1D",
-      "direction": "down",
-      "status": "price_k",
-      "score": 68,
-      "caveats": [
-       "价K已出现，13确认未完成（小一/小二进度 11/3，无时间限制）"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "MANTRA",
-    "price": 0.00214,
-    "price_source": "binance",
-    "price_time": 1796146335.524,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 14707110,
-    "ath_distance_pct": -91.89427,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "QNT",
-    "price": 144.17,
-    "price_source": "binance",
-    "price_time": 1796146338.499,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
     "trade_plan": null,
     "data_warnings": []
    },
    {
     "symbol": "BNB",
-    "price": 561.88,
+    "price": 565.39,
     "price_source": "okx",
-    "price_time": 1796146352.177,
+    "price_time": 1796171948.271,
     "total_score": 12.0,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 74225393490,
+    "ath_distance_pct": -58.80189,
     "signals": [],
     "trade_plan": null,
     "data_warnings": []
    },
    {
-    "symbol": "PUMP",
-    "price": 0.002919,
+    "symbol": "UNI",
+    "price": 4.804,
     "price_source": "okx",
-    "price_time": 1796146353.069,
+    "price_time": 1796171952.076,
     "total_score": 12.0,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "ADI",
-    "price": 7.0621,
-    "price_source": "kucoin",
-    "price_time": 1796146357.645,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 61066468,
-    "ath_distance_pct": -20.59809,
-    "signals": [
-     {
-      "model": "price_k",
-      "timeframe": "1D",
-      "direction": "down",
-      "status": "price_k",
-      "score": 68,
-      "caveats": [
-       "价K已出现，13确认未完成（小一/小二进度 13/3，无时间限制）"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "ZEC",
-    "price": 852.71,
-    "price_source": "okx",
-    "price_time": 1796146229.733,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "KCS",
-    "price": 6.058,
-    "price_source": "kucoin",
-    "price_time": 1796146358.276,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "XMR",
-    "price": 386.48,
-    "price_source": "kraken",
-    "price_time": 1796146358.311,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [
-     {
-      "model": "price_k",
-      "timeframe": "1D",
-      "direction": "down",
-      "status": "confirmed_13",
-      "score": 92,
-      "caveats": []
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "NIL",
-    "price": 0.04384,
-    "price_source": "binance",
-    "price_time": 1796146356.964,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 24571978,
-    "ath_distance_pct": -95.1275,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "AAPLX",
-    "price": 352.09,
-    "price_source": "kucoin",
-    "price_time": 1796146362.115,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 13003473,
-    "ath_distance_pct": -2.80152,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "GRAM",
-    "price": 0.9905,
-    "price_source": "okx",
-    "price_time": 1796146366.438,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "BDX",
-    "price": 0.05978,
-    "price_source": "kucoin",
-    "price_time": 1796146369.119,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [
-     {
-      "model": "price_k",
-      "timeframe": "1D",
-      "direction": "down",
-      "status": "price_k",
-      "score": 68,
-      "caveats": [
-       "价K已出现，13确认未完成（小一/小二进度 4/3，无时间限制）"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "DATA",
-    "price": 0.0753,
-    "price_source": "okx",
-    "price_time": 1796146368.065,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 27299118,
-    "ath_distance_pct": -99.48996,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "INFI",
-    "price": 0.0625,
-    "price_source": "kucoin",
-    "price_time": 1796146369.83,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "INIT",
-    "price": 0.09528,
-    "price_source": "binance",
-    "price_time": 1796146367.023,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 21016903,
-    "ath_distance_pct": -93.30803,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "ENA",
-    "price": 0.1085,
-    "price_source": "okx",
-    "price_time": 1796146376.963,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "TEA",
-    "price": 3.156e-05,
-    "price_source": "kucoin",
-    "price_time": 1796146379.854,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "REZ",
-    "price": 0.002714,
-    "price_source": "binance",
-    "price_time": 1796146377.249,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 25166630,
-    "ath_distance_pct": -99.02883,
-    "signals": [
-     {
-      "model": "price_k",
-      "timeframe": "1D",
-      "direction": "down",
-      "status": "confirmed_13",
-      "score": 92,
-      "caveats": []
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "ETH",
-    "price": 1688.02,
-    "price_source": "okx",
-    "price_time": 1796146229.273,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 2911622000,
+    "ath_distance_pct": -89.31892,
     "signals": [
      {
       "model": "price_k",
@@ -2281,267 +1823,31 @@
     "data_warnings": []
    },
    {
-    "symbol": "SHIB",
-    "price": 3.691e-06,
-    "price_source": "okx",
-    "price_time": 1796146382.464,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "MON",
-    "price": 0.009247,
-    "price_source": "okx",
-    "price_time": 1796146383.028,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "LUNC",
-    "price": 4.552e-05,
+    "symbol": "QNT",
+    "price": 143.45,
     "price_source": "binance",
-    "price_time": 1796146381.524,
+    "price_time": 1796171948.521,
     "total_score": 12.0,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [
-     {
-      "model": "breakout",
-      "timeframe": "1D",
-      "direction": "up",
-      "status": "failed",
-      "score": 40,
-      "caveats": [
-       "假突破：收盘价跌回突破K线最低点下方，趋势延续失败"
-      ]
-     }
-    ],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "PROM",
-    "price": 4.432,
-    "price_source": "binance",
-    "price_time": 1796146383.083,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 80646415,
-    "ath_distance_pct": -95.83007,
+    "market_cap_usd": 2083187290,
+    "ath_distance_pct": -66.51705,
     "signals": [],
     "trade_plan": null,
     "data_warnings": []
    },
    {
-    "symbol": "USELESS",
-    "price": 0.09612,
-    "price_source": "kucoin",
-    "price_time": 1796146384.65,
+    "symbol": "XMR",
+    "price": 389.16,
+    "price_source": "kraken",
+    "price_time": 1796171959.071,
     "total_score": 12.0,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "IDOL",
-    "price": 0.02373,
-    "price_source": "kucoin",
-    "price_time": 1796146385.385,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 53179858,
-    "ath_distance_pct": -49.78872,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "DOT",
-    "price": 0.6742,
-    "price_source": "okx",
-    "price_time": 1796146385.668,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "ENSO",
-    "price": 0.391,
-    "price_source": "binance",
-    "price_time": 1796146385.521,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 8038723,
-    "ath_distance_pct": -91.57316,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "BTC",
-    "price": 60673.3,
-    "price_source": "okx",
-    "price_time": 1796146228.972,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "JCT",
-    "price": 0.001581,
-    "price_source": "kucoin",
-    "price_time": 1796146388.421,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 18108538,
-    "ath_distance_pct": -91.48092,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "XLM",
-    "price": 0.12632,
-    "price_source": "okx",
-    "price_time": 1796146388.265,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "SKYAI",
-    "price": 0.03217,
-    "price_source": "kucoin",
-    "price_time": 1796146389.171,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 32137112,
-    "ath_distance_pct": -96.23674,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "PLUME",
-    "price": 0.01086,
-    "price_source": "binance",
-    "price_time": 1796146386.992,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 76157746,
-    "ath_distance_pct": -95.62284,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "AKE",
-    "price": 0.0009533,
-    "price_source": "kucoin",
-    "price_time": 1796146389.98,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 22223929,
-    "ath_distance_pct": -99.3345,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "ON",
-    "price": 0.107,
-    "price_source": "kucoin",
-    "price_time": 1796146390.223,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 15291301,
-    "ath_distance_pct": -76.30717,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "STAY",
-    "price": 5.74e-06,
-    "price_source": "kucoin",
-    "price_time": 1796146393.181,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": []
-   },
-   {
-    "symbol": "MCAT",
-    "price": 0.5764,
-    "price_source": "kucoin",
-    "price_time": 1796146393.884,
-    "total_score": 12.0,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 20.0,
-    "market_cap_usd": 54288115,
-    "ath_distance_pct": -51.50879,
+    "market_cap_usd": 7334353581,
+    "ath_distance_pct": -51.19563,
     "signals": [
      {
       "model": "price_k",
@@ -2556,10 +1862,10 @@
     "data_warnings": []
    },
    {
-    "symbol": "RESOLV",
-    "price": 0.01328,
+    "symbol": "DATA",
+    "price": 0.07839,
     "price_source": "okx",
-    "price_time": 1796146396.042,
+    "price_time": 1796171961.567,
     "total_score": 12.0,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
@@ -2571,40 +1877,40 @@
     "data_warnings": []
    },
    {
-    "symbol": "ELIZAOS",
-    "price": 0.000211,
+    "symbol": "KCS",
+    "price": 5.912,
     "price_source": "kucoin",
-    "price_time": 1796146396.824,
+    "price_time": 1796171962.655,
     "total_score": 12.0,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 825964875,
+    "ath_distance_pct": -79.48545,
     "signals": [],
     "trade_plan": null,
     "data_warnings": []
    },
    {
-    "symbol": "KITE",
-    "price": 0.11439,
-    "price_source": "okx",
-    "price_time": 1796146397.665,
+    "symbol": "ADI",
+    "price": 7.0646,
+    "price_source": "kucoin",
+    "price_time": 1796171963.109,
     "total_score": 12.0,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 20.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
+    "market_cap_usd": 61036124,
+    "ath_distance_pct": -20.64252,
     "signals": [
      {
-      "model": "breakout",
+      "model": "price_k",
       "timeframe": "1D",
-      "direction": "up",
-      "status": "failed",
-      "score": 40,
+      "direction": "down",
+      "status": "price_k",
+      "score": 68,
       "caveats": [
-       "假突破：收盘价跌回突破K线最低点下方，趋势延续失败"
+       "价K已出现，13确认未完成（小一/小二进度 14/3，无时间限制）"
       ]
      }
     ],
@@ -2612,10 +1918,446 @@
     "data_warnings": []
    },
    {
-    "symbol": "MYRO",
-    "price": 0.001378,
+    "symbol": "NIL",
+    "price": 0.04294,
+    "price_source": "binance",
+    "price_time": 1796171964.743,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "AAPLX",
+    "price": 353.8,
     "price_source": "kucoin",
-    "price_time": 1796146394.471,
+    "price_time": 1796171965.808,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "MANTRA",
+    "price": 0.00209,
+    "price_source": "binance",
+    "price_time": 1796171959.864,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "GRAM",
+    "price": 0.9675,
+    "price_source": "okx",
+    "price_time": 1796171972.076,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 2805498387,
+    "ath_distance_pct": -88.2867,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "INFI",
+    "price": 0.0598,
+    "price_source": "kucoin",
+    "price_time": 1796171974.056,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "PI",
+    "price": 0.04784,
+    "price_source": "okx",
+    "price_time": 1796171976.079,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 543926926,
+    "ath_distance_pct": -98.40348,
+    "signals": [
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "invalid",
+      "score": 40,
+      "caveats": [
+       "黑马陨落/主力放弃：出世最低点被收盘价跌破，原文规定无条件离场，不再跟踪"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "MON",
+    "price": 0.008601,
+    "price_source": "okx",
+    "price_time": 1796171978.562,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 222929702,
+    "ath_distance_pct": -82.33969,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "ENA",
+    "price": 0.10475,
+    "price_source": "okx",
+    "price_time": 1796171982.274,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 1412228562,
+    "ath_distance_pct": -93.10737,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "INIT",
+    "price": 0.09865,
+    "price_source": "binance",
+    "price_time": 1796171978.826,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "SHIB",
+    "price": 3.614e-06,
+    "price_source": "okx",
+    "price_time": 1796171984.073,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 2128883569,
+    "ath_distance_pct": -95.80665,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "IDOL",
+    "price": 0.02244,
+    "price_source": "kucoin",
+    "price_time": 1796171986.415,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 51140793,
+    "ath_distance_pct": -51.72487,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "PROM",
+    "price": 4.429,
+    "price_source": "binance",
+    "price_time": 1796171979.11,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 80870498,
+    "ath_distance_pct": -95.81707,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "TEA",
+    "price": 3.159e-05,
+    "price_source": "kucoin",
+    "price_time": 1796171990.059,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "XLM",
+    "price": 0.12317,
+    "price_source": "okx",
+    "price_time": 1796171991.442,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 4371782933,
+    "ath_distance_pct": -85.93325,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "JCT",
+    "price": 0.001545,
+    "price_source": "kucoin",
+    "price_time": 1796171992.195,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "DEBIT",
+    "price": 0.464,
+    "price_source": "kucoin",
+    "price_time": 1796171992.736,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 8003182,
+    "ath_distance_pct": -89.19147,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "PLUME",
+    "price": 0.01059,
+    "price_source": "binance",
+    "price_time": 1796171990.719,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 74426529,
+    "ath_distance_pct": -95.72329,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "ELIZAOS",
+    "price": 0.000309,
+    "price_source": "kucoin",
+    "price_time": 1796171993.685,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "MUBARAK",
+    "price": 0.02311,
+    "price_source": "binance",
+    "price_time": 1796171992.751,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "ETH",
+    "price": 1662.51,
+    "price_source": "okx",
+    "price_time": 1796171801.267,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 203204935007,
+    "ath_distance_pct": -66.39828,
+    "signals": [
+     {
+      "model": "price_k",
+      "timeframe": "1D",
+      "direction": "down",
+      "status": "price_k",
+      "score": 68,
+      "caveats": [
+       "价K已出现，13确认未完成（小一/小二进度 13/3，无时间限制）"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "ON",
+    "price": 0.1047,
+    "price_source": "kucoin",
+    "price_time": 1796171996.208,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "STRK",
+    "price": 0.02758,
+    "price_source": "okx",
+    "price_time": 1796171996.36,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 217683378,
+    "ath_distance_pct": -99.37615,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "STAY",
+    "price": 5.26e-06,
+    "price_source": "kucoin",
+    "price_time": 1796171998.983,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "MCAT",
+    "price": 0.5754,
+    "price_source": "kucoin",
+    "price_time": 1796172000.131,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 54144205,
+    "ath_distance_pct": -51.63449,
+    "signals": [
+     {
+      "model": "price_k",
+      "timeframe": "1D",
+      "direction": "down",
+      "status": "confirmed_13",
+      "score": 92,
+      "caveats": []
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "ZEC",
+    "price": 813.3,
+    "price_source": "okx",
+    "price_time": 1796171801.068,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 13894020444,
+    "ath_distance_pct": -74.50383,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "ICNT",
+    "price": 0.27663,
+    "price_source": "kucoin",
+    "price_time": 1796172002.272,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 70140153,
+    "ath_distance_pct": -53.09664,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "CORE",
+    "price": 0.007364,
+    "price_source": "okx",
+    "price_time": 1796172002.029,
+    "total_score": 12.0,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 20.0,
+    "market_cap_usd": 11527652,
+    "ath_distance_pct": -99.88028,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": []
+   },
+   {
+    "symbol": "BERA",
+    "price": 0.079,
+    "price_source": "okx",
+    "price_time": 1796171998.07,
     "total_score": 11.8,
     "technical_score": 4.5,
     "fundamental_score": 0.0,
@@ -2632,35 +2374,73 @@
       "caveats": [
        "计数进行中（1/3），9天窗口还剩 7 天；小一已确立"
       ]
+     },
+     {
+      "model": "dark_horse",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "invalid",
+      "score": 40,
+      "caveats": [
+       "黑马陨落/主力放弃：出世最低点被收盘价跌破，原文规定无条件离场，不再跟踪"
+      ]
      }
     ],
     "trade_plan": null,
     "data_warnings": [
-     "价格仅有 1 个来源，未达到 2 源交叉验证要求；失败/跳过: coingecko(HttpError)"
+     "okx/kraken 价格偏差 1.27%（okx 0.079 / kraken 0.08），该价格未通过交叉验证"
+    ]
+   },
+   {
+    "symbol": "PYBOBO",
+    "price": 0.0003973,
+    "price_source": "kucoin",
+    "price_time": 1796172001.454,
+    "total_score": 11.8,
+    "technical_score": 4.5,
+    "fundamental_score": 0.0,
+    "risk_score": 38.0,
+    "market_cap_usd": 59288551,
+    "ath_distance_pct": -64.19228,
+    "signals": [
+     {
+      "model": "one_plus_three",
+      "timeframe": "1D",
+      "direction": "up",
+      "status": "candidate",
+      "score": 45,
+      "caveats": [
+       "计数进行中（1/3），9天窗口还剩 7 天；小一已确立"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": [
+     "kucoin/coingecko 价格偏差 1.04%（kucoin 0.0003973 / coingecko 0.00040144），该价格未通过交叉验证"
     ]
    },
    {
     "symbol": "VANA",
-    "price": 0.744,
+    "price": 0.712,
     "price_source": "binance",
-    "price_time": 1796146321.633,
+    "price_time": 1796171946.199,
     "total_score": 9.3,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
     "risk_score": 38.0,
-    "market_cap_usd": 22701571,
-    "ath_distance_pct": -97.90887,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
     "signals": [],
     "trade_plan": null,
     "data_warnings": [
-     "binance/coingecko 价格偏差 1.22%（binance 0.744 / coingecko 0.734943），该价格未通过交叉验证"
+     "binance/coingecko 价格偏差 1.31%（binance 0.712 / coingecko 0.721333），该价格未通过交叉验证"
     ]
    },
    {
     "symbol": "RWUSD",
-    "price": 1.0,
+    "price": 0.9999,
     "price_source": "binance",
-    "price_time": 1796146186.765,
+    "price_time": 1796171933.522,
     "total_score": 9.3,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
@@ -2674,27 +2454,10 @@
     ]
    },
    {
-    "symbol": "VERITY",
-    "price": 1.4927,
-    "price_source": "kucoin",
-    "price_time": 1796146373.983,
-    "total_score": 9.3,
-    "technical_score": 0.0,
-    "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": null,
-    "ath_distance_pct": null,
-    "signals": [],
-    "trade_plan": null,
-    "data_warnings": [
-     "kraken/1W K线全部失败: HttpError: Kraken error: EQuery:Unknown asset pair"
-    ]
-   },
-   {
-    "symbol": "AGT",
-    "price": 0.015484,
-    "price_source": "kucoin",
-    "price_time": 1796146388.206,
+    "symbol": "AT",
+    "price": 0.0536,
+    "price_source": "binance",
+    "price_time": 1796171964.981,
     "total_score": 9.3,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
@@ -2717,10 +2480,55 @@
     ]
    },
    {
-    "symbol": "YOM",
-    "price": 0.00821,
+    "symbol": "BDX",
+    "price": 0.06056,
     "price_source": "kucoin",
-    "price_time": 1796146391.369,
+    "price_time": 1796171975.804,
+    "total_score": 9.3,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 38.0,
+    "market_cap_usd": 486751217,
+    "ath_distance_pct": -86.28358,
+    "signals": [
+     {
+      "model": "price_k",
+      "timeframe": "1D",
+      "direction": "down",
+      "status": "price_k",
+      "score": 68,
+      "caveats": [
+       "价K已出现，13确认未完成（小一/小二进度 5/3，无时间限制）"
+      ]
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": [
+     "kucoin/coingecko 价格偏差 2.27%（kucoin 0.06056 / coingecko 0.061934），该价格未通过交叉验证"
+    ]
+   },
+   {
+    "symbol": "VERITY",
+    "price": 1.4816,
+    "price_source": "kucoin",
+    "price_time": 1796171979.965,
+    "total_score": 9.3,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 38.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": [
+     "kraken/1W K线全部失败: HttpError: Kraken error: EQuery:Unknown asset pair"
+    ]
+   },
+   {
+    "symbol": "AGT",
+    "price": 0.014659,
+    "price_source": "kucoin",
+    "price_time": 1796171990.658,
     "total_score": 9.3,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
@@ -2732,11 +2540,52 @@
       "model": "price_k",
       "timeframe": "1D",
       "direction": "down",
-      "status": "price_k",
-      "score": 68,
-      "caveats": [
-       "价K已出现，13确认未完成（小一/小二进度 9/3，无时间限制）"
-      ]
+      "status": "confirmed_13",
+      "score": 92,
+      "caveats": []
+     }
+    ],
+    "trade_plan": null,
+    "data_warnings": [
+     "价格仅有 1 个来源，未达到 2 源交叉验证要求；失败/跳过: coingecko(HttpError)"
+    ]
+   },
+   {
+    "symbol": "GOOGLX",
+    "price": 298.09,
+    "price_source": "kucoin",
+    "price_time": 1796171994.687,
+    "total_score": 9.3,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 38.0,
+    "market_cap_usd": 70056977,
+    "ath_distance_pct": -27.14828,
+    "signals": [],
+    "trade_plan": null,
+    "data_warnings": [
+     "kraken/1W K线全部失败: HttpError: Kraken error: EQuery:Unknown asset pair"
+    ]
+   },
+   {
+    "symbol": "ZEUS",
+    "price": 0.00612,
+    "price_source": "kucoin",
+    "price_time": 1796171999.713,
+    "total_score": 9.3,
+    "technical_score": 0.0,
+    "fundamental_score": 0.0,
+    "risk_score": 38.0,
+    "market_cap_usd": null,
+    "ath_distance_pct": null,
+    "signals": [
+     {
+      "model": "price_k",
+      "timeframe": "1D",
+      "direction": "down",
+      "status": "confirmed_13",
+      "score": 92,
+      "caveats": []
      }
     ],
     "trade_plan": null,
@@ -2746,9 +2595,9 @@
    },
    {
     "symbol": "SKDDB",
-    "price": 7.41,
+    "price": 7.29,
     "price_source": "binance",
-    "price_time": 1796146394.439,
+    "price_time": 1796172000.697,
     "total_score": 9.3,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
@@ -2763,7 +2612,7 @@
       "status": "price_k",
       "score": 68,
       "caveats": [
-       "价K已出现，13确认未开始"
+       "价K已出现，13确认未完成（小一/小二进度 1/3，无时间限制）"
       ]
      },
      {
@@ -2784,9 +2633,9 @@
    },
    {
     "symbol": "UVXYB",
-    "price": 18.94,
+    "price": 18.64,
     "price_source": "binance",
-    "price_time": 1796146395.602,
+    "price_time": 1796171975.548,
     "total_score": 9.3,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
@@ -2801,7 +2650,7 @@
       "status": "price_k",
       "score": 68,
       "caveats": [
-       "价K已出现，13确认未开始"
+       "价K已出现，13确认未完成（小一/小二进度 1/3，无时间限制）"
       ]
      },
      {
@@ -2821,38 +2670,39 @@
     ]
    },
    {
-    "symbol": "PYBOBO",
-    "price": 0.0004079,
-    "price_source": "kucoin",
-    "price_time": 1796146397.148,
-    "total_score": 9.3,
-    "technical_score": 0.0,
+    "symbol": "TRUMP",
+    "price": 0.8291,
+    "price_source": "okx",
+    "price_time": 1796171801.36,
+    "total_score": 9.1,
+    "technical_score": 4.5,
     "fundamental_score": 0.0,
-    "risk_score": 38.0,
-    "market_cap_usd": 61043430,
-    "ath_distance_pct": -63.13796,
+    "risk_score": 56.0,
+    "market_cap_usd": 243137639,
+    "ath_distance_pct": -98.87326,
     "signals": [
      {
-      "model": "price_k",
+      "model": "one_plus_three",
       "timeframe": "1D",
-      "direction": "down",
-      "status": "price_k",
-      "score": 68,
+      "direction": "up",
+      "status": "candidate",
+      "score": 45,
       "caveats": [
-       "价K已出现，13确认未完成（小一/小二进度 6/3，无时间限制）"
+       "计数进行中（1/3），9天窗口还剩 7 天；小一已确立"
       ]
      }
     ],
     "trade_plan": null,
     "data_warnings": [
-     "kucoin/coingecko 价格偏差 1.31%（kucoin 0.0004079 / coingecko 0.00041326），该价格未通过交叉验证"
+     "okx/kraken 价格偏差 1.21%（okx 0.8291 / kraken 0.8391），该价格未通过交叉验证",
+     "okx/kucoin 价格偏差 1.07%（okx 0.8291 / kucoin 0.838），该价格未通过交叉验证"
     ]
    },
    {
     "symbol": "GAIB",
-    "price": 0.014119,
+    "price": 0.013948,
     "price_source": "kucoin",
-    "price_time": 1796146347.34,
+    "price_time": 1796171957.04,
     "total_score": 6.6,
     "technical_score": 0.0,
     "fundamental_score": 0.0,
@@ -2868,15 +2718,15 @@
    },
    {
     "symbol": "ACE",
-    "price": 0.04903,
+    "price": 0.05068,
     "price_source": "okx",
-    "price_time": 1796146399.379,
+    "price_time": 1796172000.769,
     "total_score": 6.4,
     "technical_score": 4.5,
     "fundamental_score": 0.0,
     "risk_score": 74.0,
-    "market_cap_usd": 10169682,
-    "ath_distance_pct": -99.49072,
+    "market_cap_usd": 10505714,
+    "ath_distance_pct": -99.47392,
     "signals": [
      {
       "model": "one_plus_three",
@@ -2885,22 +2735,22 @@
       "status": "candidate",
       "score": 45,
       "caveats": [
-       "计数进行中（4/3），9天窗口还剩 4 天；小一/小二已确立，差小三创新高"
+       "计数进行中（5/3），9天窗口还剩 3 天；小一/小二已确立，差小三创新高"
       ]
      }
     ],
     "trade_plan": null,
     "data_warnings": [
-     "okx/binance 价格偏差 73.36%（okx 0.04903 / binance 0.085），该价格未通过交叉验证",
-     "okx/coingecko 价格偏差 73.78%（okx 0.04903 / coingecko 0.085202），该价格未通过交叉验证",
-     "okx/kucoin 价格偏差 5.36%（okx 0.04903 / kucoin 0.0464），该价格未通过交叉验证"
+     "okx/binance 价格偏差 74.03%（okx 0.05068 / binance 0.0882），该价格未通过交叉验证",
+     "okx/coingecko 价格偏差 73.66%（okx 0.05068 / coingecko 0.088012），该价格未通过交叉验证",
+     "okx/kucoin 价格偏差 1.36%（okx 0.05068 / kucoin 0.04999），该价格未通过交叉验证"
     ]
    }
   ]
  },
  "latest_run": {
   "date": "2026-12-02",
-  "count": 12,
+  "count": 11,
   "status": "success",
   "detail": "crypto: success; email: true",
   "source": "GitHub Actions"
@@ -2908,7 +2758,7 @@
  "runs": [
   {
    "date": "2026-12-02",
-   "count": 12,
+   "count": 11,
    "status": "success",
    "detail": "crypto: success; email: true",
    "source": "GitHub Actions"
